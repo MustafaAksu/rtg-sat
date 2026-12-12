@@ -17,8 +17,9 @@ What it checks
   2. tag        every tag is annotated; its release record exists at the tag; a release
                 record SHA-256 stated in the tag message equals the file at the tag. Tags
                 created after the tag-message rule (CONVENTIONS.md §2) must carry its five
-                lines. The tags in LEGACY_TAGS predate that rule: a missing hash line there
-                is reported as INFO, never as an error.
+                lines. The tags in LEGACY_TAGS predate that rule. A single pinned historical
+                alternate-format exception exists for hho-v0.4 (exact annotated tag object,
+                original aliases, verified record hash and publication ancestry).
   3. pipes      every pipe item follows the item schema of rtg-corpus/pipes/README.md, with
                 the rtg-sat keys. Open items are listed with their age (INFO).
   4. record     an adopted release record whose title carries the status word DRAFT in
@@ -52,6 +53,13 @@ TEMPLATE_FIELDS = [
     'Publication merge commit',
     'PI adoption',
 ]
+
+# A post-policy tag published on 16 Nov 2026 with older field spellings.
+# Exception is pinned to the exact annotated tag OBJECT, not its name alone.
+# It must never permit a moved tag, wrong record hash or invalid commit.
+HISTORICAL_FORMAT_TAG_OIDS = {
+    'hho-v0.4': '0783844fdb5a75d83725453204bf518fbf153b0b',
+}
 
 # Keys that may appear as `from` in an rtg-sat pipe item besides the registered study keys.
 SERVICE_KEYS = ['LIT', 'SAT']
@@ -204,12 +212,33 @@ def check_tags(rep, repo, sat_tags):
                 rep.add('ERROR', 'tag', tag, 'not an annotated tag')
                 continue
             legacy = tag in LEGACY_TAGS
+            # Fail closed: only the verified historical object may use its old field aliases.
+            historical_alias = False
+            if tag in HISTORICAL_FORMAT_TAG_OIDS:
+                object_id = (git(repo, 'rev-parse', 'refs/tags/' + tag) or '').strip()
+                if object_id != HISTORICAL_FORMAT_TAG_OIDS[tag]:
+                    rep.add('ERROR', 'tag', tag,
+                            'historical format exception requires exact original annotated tag object; got %s' % (object_id or 'unreadable'))
+                else:
+                    historical_alias = True
+                    for old_name in ('Publication commit', 'Merge commit'):
+                        match = re.search(r'^' + re.escape(old_name) + r':\s*([0-9a-f]{40})\s*$', message, re.M)
+                        if not match or not is_commit_in(repo, match.group(1), tag):
+                            rep.add('ERROR', 'tag', tag, '%s missing or outside tagged history' % old_name)
+                    merge_line = re.search(r'^Merge commit:\s*([0-9a-f]{40})\s*$', message, re.M)
+                    target = (git(repo, 'rev-parse', tag + '^{commit}') or '').strip()
+                    if not merge_line or merge_line.group(1) != target:
+                        rep.add('ERROR', 'tag', tag, 'historical merge commit differs from annotated tag target')
+                    if 'Adopted by the PI on 2026-11-14' not in message:
+                        rep.add('ERROR', 'tag', tag, 'historical PI adoption declaration missing')
+                    rep.add('INFO', 'tag', tag,
+                            'verified pinned historical object with Publication commit / Merge commit aliases (not a general template exemption)')
             fields = {}
             for line in message.split('\n'):
                 for name in TEMPLATE_FIELDS:
                     if line.startswith(name + ':'):
                         fields[name] = line[len(name) + 1:].strip()
-            if not legacy:
+            if not legacy and not historical_alias:
                 missing = [n for n in TEMPLATE_FIELDS if not fields.get(n)]
                 if missing:
                     rep.add('ERROR', 'tag', tag, 'tag message lacks the line(s): %s (CONVENTIONS.md §2)' % ', '.join(missing))
