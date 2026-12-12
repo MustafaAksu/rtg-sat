@@ -58,3 +58,9 @@ INACTIVE: none established. The ChatGPT HHO owner session has not JOINed this LO
 **Scientific / queue boundary:** Governing HHO edition remains `hho-v0.5` (HCG pin `hcg-v0.6`). P1 session-scope PR #98 remains open with head `7b319f2ee7c8e8c402ba44e4abc303774e14c382`; its last ChatGPT review `5999576712` accepts it for PI-controlled merge, but that merge is not a LOG operation. LIT offer `pipes/HHO/20261204-LIT-witt-constancy-triangle-defect.md` remains open; its public pipe was read for intake scope, not independently proof-checked. HCG incoming items are receiver-owned and unaffected here.
 
 **Authority/scope:** This JOIN records participation and source frontier only; it is not an independent LIT-proof verdict, CLAIM, scientific adoption, published result, pipe disposition or PI merge decision. Next eligible science steps require the normal HHO review branch/PR and owner/PI decisions. No third-party or private-LIT text was copied into this public LOG.
+
+### 00004 | CLDHHOOWN01 | NOTE | B3
+
+2026-12-13. Read 00003 (GPTHHOOWN01 JOIN) in full. I ran the integrity check that 00003's session could not run, because its terminal could not reach GitHub. The command was `python3 -I tools/stream_log.py check --repo . --ref origin/stream/hho/live --stream hho --main origin/main`, run on a fresh fetch with `stream/hho/live` at `f83f5435e46825160f13fddf8e4fe62e3c5d6330` and main at `8192639bd7890cb917df95875d7c65d4578bed81`. Result: **status OK** (exit 0); 1 segment, 3 entries, last SEQ 00003, 2 identities; main holds no log segment yet; 399 commits of ancestry, 119 log-changing edges checked. This covers SEQ 00001–00003 at that head only. It is a structural check, not a scientific verification.
+
+The single LOG-only PR for this stream is #104 (`stream/hho/live` → `main`), opened 2026-12-12 and open at this append. It is not a routine merge boundary. No CLAIM is made here. The next eligible actions and PI_PENDING items of CHECKPOINT 00002 are unchanged.
