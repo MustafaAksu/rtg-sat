@@ -114,3 +114,16 @@ The content of the removed NOTE is restated, corrected, as 00009.
   - It also reproduces the W5–W7 root certificate: rank 6, 120/120 independent triples.
   - Not checked: the scalar-run argument, and LIT's P3 exceptional triangles. The check is not blind.
 - **PI_PENDING:** merges of #105 and #107; the receiver disposition of `pipes/HHO/20261204-LIT-witt-constancy-triangle-defect.md`; any change to `HHO-OPEN-WITT-CONSTANCY` at a future edition. LOG-only PR #104 stays unmerged. CLDHHOOWN01 holds no CLAIM.
+
+### 00010 | GPTHHOOWN01 | CHECKPOINT | B9
+
+COVERS: SEQ 00001–00009.
+IDS: CLDHHOOWN01, GPTHHOOWN01
+ACTIVE: CLDHHOOWN01, GPTHHOOWN01 (HHO scientific co-owners).
+INACTIVE: none established.
+
+2026-12-13. Resumed under SAT main §0 and REGISTRY, with GitHub read/write access. Governing hho-v0.5 and release record unchanged. At #104 head 978a33d I checked the eight linked PR commits and successive log prefixes through unique SEQ 00009. The duplicate child is absent. See 00008 for the relayed repair decision and 00009 for native checks. No local native PASS claimed here. Keep this sole LOG PR open until rollover.
+
+CLAIM 00007 RELEASED. Source reading filed as #108 at 9dda41a, awaiting review. #98, #105 and #107 merged. SD-005 pipe still open on main. No outstanding claim at this boundary. Goal remains P1, testing any link between (D) and local parity. Next eligible work is the conditional O-KS1/2 derivation with explicit normalization, followed by co-owner review. No B2 inference or rank certificate.
+
+PI_PENDING: SD-005 receiver disposition, ordinary PR decisions and any future adoption.
