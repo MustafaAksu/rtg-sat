@@ -10,7 +10,7 @@ PI: Mustafa (final authority on all scientific and methodological decisions).
 
 ## Session entry — shared LOG
 
-**Effective only after PI-authorized merge of the SAT LOG rollout.** See local `CONVENTIONS.md` §0 for the complete protocol. The scientific source of truth remains the adopted study tag and release record. LOG is append-only **operational** continuity, never an adopted study edition, a substitute for `pipes/`, or permission to publish a claim.
+**Effective only after PI-authorized merge of the SAT LOG rollout.** See local `CONVENTIONS.md` §0 for the complete protocol, adapted from `rtg-corpus` commit `922bf82d8ee11bfdfbfde57a810fc8201f3db568`; later upstream changes are not automatically imported. The scientific source of truth remains the adopted study tag and release record. LOG is append-only **operational** continuity, never an adopted study edition, a substitute for `pipes/`, or permission to publish a claim.
 
 Every registered study and SAT repository-maintenance stream has its **own** permanently retained shared ref `stream/<key>/live`. The current segment is the highest `records/<key>/<CODE>_STREAM_NNNN.md` (starting `0001`). No empty logs/refs are required for an inactive stream. Only authorized participants for that stream may initialize or append; a session's first entry is its own JOIN. Identity codes are fixed ASCII alphanumeric and different for each stream.
 
@@ -29,4 +29,4 @@ Use the **byte-exact read-only** `tools/stream_log.py` from the local repository
 python3 tools/stream_log.py resume --repo . --ref stream/sat/live --stream sat --main main
 ```
 
-A missing ref before authorized initialization is not a successful check; missing or ambiguous history in an established route is **UNVERIFIED/HALT**, never a reason to silently recreate it. The LOG ref is kept when a log-only PR eventually merges at segment rollover. Do not mix ordinary science PRs with the long-lived LOG-only PR.
+A missing ref before authorized initialization is not a successful check; missing or ambiguous history in an established route is **UNVERIFIED/HALT**, never a reason to silently recreate it. The LOG ref is kept when a log-only PR eventually merges at segment rollover. Do **not** enable automatic deletion of merged PR head branches: it may delete a permanent `stream/*/live` ref. Do not mix ordinary science PRs with the long-lived LOG-only PR.
