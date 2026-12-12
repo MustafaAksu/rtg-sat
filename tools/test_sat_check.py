@@ -182,15 +182,15 @@ class SatCheckTests(unittest.TestCase):
     def _create_hho_v04_alias_tag(self, wrong_record_hash=False):
         """Synthetic copy of the historical tag-message layout; source OID overridden per fixture."""
         path = 'records/hho/HHO_v0.4_RELEASE_RECORD.md'
-        record = '# HHO v0.4 — release record\\n'
+        record = '# HHO v0.4 — release record\n'
         write(self.fx.repo, path, record)
         publication = self.fx.commit('hho 0.4 payload')
         merged = self.fx.commit('hho 0.4 merge')
         stated = '0' * 64 if wrong_record_hash else sha(record)
-        message = ('HHO v0.4 - historical aliases\\n\\n'
-                   'Adopted by the PI on 2026-11-14 as a register edition.\\n'
-                   'Release record: %s\\nRelease record SHA-256: %s\\n'
-                   'Publication commit: %s\\nMerge commit: %s\\n' %
+        message = ('HHO v0.4 - historical aliases\n\n'
+                   'Adopted by the PI on 2026-11-14 as a register edition.\n'
+                   'Release record: %s\nRelease record SHA-256: %s\n'
+                   'Publication commit: %s\nMerge commit: %s\n' %
                    (path, stated, publication, merged))
         git(self.fx.repo, 'tag', '-a', 'hho-v0.4', '-m', message)
         return git(self.fx.repo, 'rev-parse', 'refs/tags/hho-v0.4')
