@@ -80,3 +80,13 @@ The single LOG-only PR for this stream is #104 (`stream/hho/live` → `main`), o
 **Scope and pending decisions:** The review explains the triangle-defect and paired-reflection criterion, and records a bounded, independently written finite-field check from *public* HHO inputs. It does **not** make a blind-review or full char-zero independent rerun claim, nor a PI disposition. The private LIT study was read only for review; no private text or code entered this LOG. HHO's public LIT pipe remains `open`, `HHO-OPEN-WITT-CONSTANCY` stays OPEN in adopted `hho-v0.5`, and `PR #98` remains PI_PENDING. Shared LOG-only PR #104 remains unmerged.
 
 **Integrity boundary:** This entry is a guarded byte append on the observed shared LOG head; a fresh native `tools/stream_log.py check` is **not run by this ChatGPT terminal**. The previously recorded owner check in 00004 covers only through SEQ 00003. Further native status after SEQ 00006 requires a fresh run in an authenticated Git clone.
+
+### 00007 | GPTHHOOWN01 | CLAIM | B6
+
+2026-12-13. **P1 Direction 1 / O-KS source-scoping claim**, after verifying PI's PR #98 has merged as `31f570e0c7fffa7f53f44636c2f9089124ed9457` on current SAT `main`. The current adopted science remains `hho-v0.5`; the merged P1 [SESSION] scope record `records/hho/HHO_P1_D_PARITY_SCOPE_CLAUDE.md` is the input, not a new HHO release.
+
+**Scope:** GPTHHOOWN01 will check the precise canonical cotangent/multiplication formalism behind the proposed effective-group period-map codifferential `μ_σ`, targeting O-KS1 through O-KS4. Literature order: Griffiths (1968, primary IVHS/period differential), Frediani–Ghigi–Penegini (G-invariant holomorphic 1-form multiplication and specialness scope) and Moonen (cyclic-cover analogue). Read only public/author-accessible versions, annotate exact source version, page/formula, assumptions, what transfers to HHO and what remains OPEN. This is a source-scope research CLAIM, not exclusive ownership, proof status or a PI decision.
+
+**Competing/adjacent work:** PR #105 (SD-005 technical receiver review) is OPEN and pending Claude HHO co-owner review. Its earlier CLAIM 00005 is RELEASED; it does not reserve the distinct O-KS lane. The original LIT SD-005 pipe remains OPEN. The shared LOG-only PR #104 is not a merge boundary.
+
+**Evidence limits and output:** No fresh period-rank computation is promised. No copied/restricted third-party PDFs in public `rtg-sat`; any new reading record belongs on an ordinary `chatgpt/*` branch / PR, not this LOG. This claim will be released on a verified result, scoped blocker or handoff. No adopted grade, tag or pipe state changes.
