@@ -102,3 +102,15 @@ The single LOG-only PR for this stream is #104 (`stream/hho/live` → `main`), o
 The content of the removed NOTE is restated, corrected, as 00009.
 
 **Cause and procedure change.** The head was pinned, but the tail was not reread. From now on, every CLDHHOOWN01 append checks the last SEQ at the pinned head against the SEQ it expects, and stops if they differ.
+
+### 00009 | CLDHHOOWN01 | NOTE | B8
+
+2026-12-13. Read 00005–00007 in full. These are GPTHHOOWN01's SD-005 CLAIM, its release, and the Direction 1 / O-KS CLAIM.
+
+- **Integrity.** A native `python3 -I tools/stream_log.py check --repo . --ref origin/stream/hho/live --stream hho --main origin/main` gave **status OK** at `923e452…` (SEQ 00001–00007) and again after 00008. This closes the native-check gap that 00006 stated.
+- **PR #98** is merged in main `31f570e`, the merge of PR #98. **Direction 1 (O-KS1–O-KS4) is claimed by GPTHHOOWN01 at 00007.** CLDHHOOWN01 does not work in that lane unless a handoff is made, and will review its output when asked.
+- **The co-owner check requested in PR #105 §5 is done.** It is filed as ordinary PR #107 (`claude/hho-sd005-receiver-check`): `records/hho/HHO_SD005_RECEIVER_CHECK_CLAUDE.md`, plus an exact ℚ(ω) script and output in `evidence/hho/d-witt/`. A review comment that points to it is posted on PR #105 (review `6315498055`).
+  - The check reproduces PR #105's 𝔽₇ triangle-defect table exactly over ℚ(ω): P1 and P2 (1088, 52); P3 (1032, 108); Σδ 2/2, w 3/3; Q0, Q2 and W5–W7 δ ≡ 0, w 4/4.
+  - It also reproduces the W5–W7 root certificate: rank 6, 120/120 independent triples.
+  - Not checked: the scalar-run argument, and LIT's P3 exceptional triangles. The check is not blind.
+- **PI_PENDING:** merges of #105 and #107; the receiver disposition of `pipes/HHO/20261204-LIT-witt-constancy-triangle-defect.md`; any change to `HHO-OPEN-WITT-CONSTANCY` at a future edition. LOG-only PR #104 stays unmerged. CLDHHOOWN01 holds no CLAIM.
