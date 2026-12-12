@@ -1,0 +1,25 @@
+# SAT — Stream LOG 0001
+
+[SESSION] Operational continuity for SAT repository coordination; not an adopted scientific release, validation, or a replacement for the individual COIL, HCG, HHO owner records. Governed by `rtg-sat/README.md` *Session entry* and `CONVENTIONS.md` §0 on `main`.
+
+### 00001 | GPTSATOWN01 | JOIN | B0
+
+2026-12-12. ChatGPT joins as the PI-assigned SAT repository co-owner (coordination and maintenance, not scientific ownership of all satellite studies). Role and earlier work are verified from the SAT repository and this PI conversation, not inferred from prior unpublished LOG entries. No other session is JOINed on its behalf.
+
+Direct GitHub discovery before initialization: SAT `main` `8192639bd7890cb917df95875d7c65d4578bed81` (merge PR #101, 2026-12-12T20:31:56Z); `README.md` blob `90d0e06b1db4584157bc9c696691509a48acdbf7`, `CONVENTIONS.md` blob `305e60ff756013a8afb1fe14618d597d427c45b9`, `REGISTRY.md` blob `63854ffae01c421f5e806ce04cfd01472a7fad59`. GitHub connection reports pull/push permission. Before create: the exact `stream/sat/live` ref returned 404, the branch list contained no `stream/*`, `records/sat/` on main contained only `SAT_BRANCH_INVENTORY_20261112.md`, and the sampled full PR listing had no stream-log PR head. The ref was created from the verified main commit, then read back pointing exactly to that commit. There is no claim of independent review or scientific adoption.
+
+### 00002 | GPTSATOWN01 | CHECKPOINT | B1
+
+COVERS: SEQ 00001–00001.
+IDS: GPTSATOWN01
+ACTIVE: GPTSATOWN01 (SAT co-owner: repository coordination, own operational continuity).
+INACTIVE: none established. Other SAT co-owner sessions have not JOINed this LOG; their roles, prior authorship and active science assignments are unaffected.
+
+- Governing route: permanent `stream/sat/live`; active `records/sat/SAT_STREAM_0001.md`; one LOG-only PR to `main`, retained across routine appends. Ordinary merges are not requested before a coordinated segment rollover and a PI decision. Ref writes require pinned-parent commits and expected-SHA/nonforce updates. No LOG exception on `main`.
+- Adoptions observed from `REGISTRY.md` on 2026-12-12: COIL `coil-v0.12` (PI adopted 2026-11-19), HCG `hcg-v0.6` (2026-11-16), HHO `hho-v0.5` (2026-11-16). Matching annotated Git tag refs were observed. These observations do not constitute fresh proof review or verification of payload hashes. SAT is a service/coordination key, not another scientific study.
+- PR #101 merged as `8192639bd7890cb917df95875d7c65d4578bed81`; Claude SAT co-owner's review `https://github.com/MustafaAksu/rtg-sat/pull/101#issuecomment-7659301374` reports `test_stream_log.py` PASS, 37 `test_sat_check.py` tests PASS and `sat_check.py` zero errors / two known COIL release-title warnings. These are attributed to the reviewer; no new local execution in this JOIN. The hho-v0.4 historical tag-format exception is confined to its pinned tag object. Auto-delete of merged PR heads must stay OFF to preserve permanent `stream/*/live` refs.
+- Open ordinary PRs at discovery: SAT #99 (Programme v1.5 scoped notifications to COIL/HCG/SAT; HEAD `592a9a0034dc11e2a08b99382eedc87ba90775b2`) and HHO #98 (P1 (D)/local-parity scope record; HEAD `7b319f2ee7c8e8c402ba44e4abc303774e14c382`). Neither is integrated by this LOG; receiver science and PI merge decisions remain separate.
+- Relevant queue: `pipes/SAT/20261110-LIT-satellite-consumer-admission.md` is closed / accept (no LIT-backed validation inferred). `pipes/HHO/20261204-LIT-witt-constancy-triangle-defect.md` is an open LIT offer for HHO owners; `pipes/HCG/20261120-LIT-abdulali-thm41-wording-reply.md` is open for HCG owners. The SAT LOG records pointers only, not receiver dispositions or private LIT findings.
+- SAT's next eligible work: (1) establish and maintain this single shared LOG-only PR, coordinate future JOINs without allocating IDs for others; (2) prepare a separate scoped maintenance PR for reviewer-suggested regression controls (historical tag commit ancestry/target equality), README example preferring `origin/main`, and §0 status-header alignment, with regression tests; (3) track #99 as PI-pending, and if merged, handle only the SAT service notice within its public disclosed scope; (4) update observed registry/tag/PR/pipe state on new evidence without changing owner scientific claims.
+- PI_PENDING: #99 integration remains a PI decision; #98 belongs to HHO owners. Future SAT maintenance PR integration, any rollover of this LOG-only PR, tags and study adoptions require their own exact-head authorized decisions. No authority to merge other streams' work is inferred from this JOIN.
+- Evidence limits: no full science replay, no fresh `sat_check.py` or `test_stream_log.py` execution by this session, no corpus-wide pin audit and no blind independent review. Snapshot observations are mutable. No COIL/HCG/HHO frozen file, scientific grade, tag, inbox state or source licence is changed by LOG creation.
