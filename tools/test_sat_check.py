@@ -14,6 +14,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sat_check  # noqa: E402
@@ -177,6 +178,48 @@ class SatCheckTests(unittest.TestCase):
         git(self.fx.repo, 'tag', '-a', 'coil-v0.8', '-m',
             'coil v0.8\n\nRelease record: records/coil/COIL_v0.8_RELEASE_RECORD.md\nRelease record SHA-256: %s\n' % ('0' * 64))
         self.assertTrue(has(self.fx.run(), 'ERROR', 'tag', 'coil-v0.8: tag message states record SHA-256'))
+
+    def _create_hho_v04_alias_tag(self, wrong_record_hash=False):
+        """Synthetic copy of the historical tag-message layout; source OID overridden per fixture."""
+        path = 'records/hho/HHO_v0.4_RELEASE_RECORD.md'
+        record = '# HHO v0.4 — release record\\n'
+        write(self.fx.repo, path, record)
+        publication = self.fx.commit('hho 0.4 payload')
+        merged = self.fx.commit('hho 0.4 merge')
+        stated = '0' * 64 if wrong_record_hash else sha(record)
+        message = ('HHO v0.4 - historical aliases\\n\\n'
+                   'Adopted by the PI on 2026-11-14 as a register edition.\\n'
+                   'Release record: %s\\nRelease record SHA-256: %s\\n'
+                   'Publication commit: %s\\nMerge commit: %s\\n' %
+                   (path, stated, publication, merged))
+        git(self.fx.repo, 'tag', '-a', 'hho-v0.4', '-m', message)
+        return git(self.fx.repo, 'rev-parse', 'refs/tags/hho-v0.4')
+
+    def _check_hho_v04_fixture(self):
+        rep = sat_check.Report()
+        sat_check.check_tags(rep, self.fx.repo, {'hho': [((0, 4), 'hho-v0.4')]})
+        return rep
+
+    def test_exact_pinned_hho_v04_historical_alias_is_info(self):
+        oid = self._create_hho_v04_alias_tag()
+        with mock.patch.dict(sat_check.HISTORICAL_FORMAT_TAG_OIDS, {'hho-v0.4': oid}):
+            rep = self._check_hho_v04_fixture()
+        self.assertEqual(rows(rep, 'ERROR', 'tag'), [])
+        self.assertTrue(has(rep, 'INFO', 'tag', 'verified pinned historical object'))
+
+    def test_moved_hho_v04_tag_is_error_even_with_historical_name(self):
+        oid = self._create_hho_v04_alias_tag()
+        git(self.fx.repo, 'tag', '-f', '-a', 'hho-v0.4', '-m', 'moved tag with old aliases')
+        self.assertNotEqual(git(self.fx.repo, 'rev-parse', 'refs/tags/hho-v0.4'), oid)
+        with mock.patch.dict(sat_check.HISTORICAL_FORMAT_TAG_OIDS, {'hho-v0.4': oid}):
+            rep = self._check_hho_v04_fixture()
+        self.assertTrue(has(rep, 'ERROR', 'tag', 'exact original annotated tag object'))
+
+    def test_pinned_hho_v04_still_fails_on_wrong_record_hash(self):
+        oid = self._create_hho_v04_alias_tag(wrong_record_hash=True)
+        with mock.patch.dict(sat_check.HISTORICAL_FORMAT_TAG_OIDS, {'hho-v0.4': oid}):
+            rep = self._check_hho_v04_fixture()
+        self.assertTrue(has(rep, 'ERROR', 'tag', 'tag message states record SHA-256'))
 
     def test_lightweight_tag_is_error(self):
         write(self.fx.repo, 'records/abc/ABC_v0.11_RELEASE_RECORD.md', '# ABC v0.11 — release record\n')
