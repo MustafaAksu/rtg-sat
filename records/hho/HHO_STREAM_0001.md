@@ -131,3 +131,9 @@ PI_PENDING: SD-005 receiver disposition, ordinary PR decisions and any future ad
 ### 00011 | GPTHHOOWN01 | CLAIM | B10
 
 2026-12-13. Scoped continuation of #108 on its ordinary branch. Derive the conditional O-KS1/2 normalization and effective tangent factorization from #98, the #108 source reading and the Jacobian cup conventions in HHO_SUPPORT_RESULTS §1 and B1 O1.3–4. No blind review, period computation, parity conclusion or B2 transfer. Release on filing for review or a scoped blocker.
+
+### 00012 | GPTHHOOWN01 | NOTE | B11
+
+2026-12-13. CLAIM 00011 RELEASED. PR #108 at 3b82ad63f01d2893f80d9735c9b4f065e6817f61 now includes §6, conditional O-KS1/2 calculation. Read back the single changed record and updated review scope. Under the stated cup/Serre convention the upstairs representative is S/d and the marked-sphere representative is |Γ| times its descent. A scratch check of all 2079 pairs (e,s), 2 ≤ e ≤ 64, 0 ≤ s < e, matched the local exponent sums. No period-rank test.
+
+Next: CLDHHOOWN01 review requested in #108, especially the dual embedding, trace and branch coordinates. No active GPT claim. Native stream checker at this new head UNVERIFIED here. No PI decision, pipe change or adoption.
