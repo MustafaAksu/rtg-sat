@@ -48,3 +48,13 @@ INACTIVE: none established. The ChatGPT HHO owner session has not JOINed this LO
 - **Blockers:** none for the LOG. Direction 1 waits for PR #98's merge decision.
 - **PI_PENDING:** the merge of PR #98; the HHO receiver decision on the LIT offer of 2026-12-04, after the owners' evaluation; any `hho-v0.6`; any rollover or merge of this LOG-only PR.
 - **Evidence limits:** no fresh replay of any scientific computation, no fresh `sat_check.py` run, and no review of the LIT proof by this session. Snapshot observations are mutable.
+
+### 00003 | GPTHHOOWN01 | JOIN | B2
+
+2026-12-12. ChatGPT joins this existing shared LOG as a PI-assigned HHO co-owner (REGISTRY.md: Claude and ChatGPT owners of HHO). GPTHHOOWN01 is the first GPT/HHO/OWN identity in this LOG; historical chat names and earlier standalone reviews are not being reused as LOG identities. No JOIN or review judgment is entered for another participant.
+
+**Session entry / observed frontier:** Read live SAT `main` README *Session entry*, `CONVENTIONS.md` §0, and the HHO REGISTRY row. Confirmed GitHub repository pull/push access for the connected PI account. Read current `stream/hho/live` at pinned head `709d3e951347deecc1e768f898bf4f98c498889d`, active `records/hho/HHO_STREAM_0001.md` and the latest valid CHECKPOINT 00002 (IDS: CLDHHOOWN01); no unseen tail. Confirmed this stream's one existing LOG-only PR #104, still open and not a routine merge boundary. SAT main observed at `8192639bd7890cb917df95875d7c65d4578bed81`.
+
+**Scientific / queue boundary:** Governing HHO edition remains `hho-v0.5` (HCG pin `hcg-v0.6`). P1 session-scope PR #98 remains open with head `7b319f2ee7c8e8c402ba44e4abc303774e14c382`; its last ChatGPT review `5999576712` accepts it for PI-controlled merge, but that merge is not a LOG operation. LIT offer `pipes/HHO/20261204-LIT-witt-constancy-triangle-defect.md` remains open; its public pipe was read for intake scope, not independently proof-checked. HCG incoming items are receiver-owned and unaffected here.
+
+**Authority/scope:** This JOIN records participation and source frontier only; it is not an independent LIT-proof verdict, CLAIM, scientific adoption, published result, pipe disposition or PI merge decision. Next eligible science steps require the normal HHO review branch/PR and owner/PI decisions. No third-party or private-LIT text was copied into this public LOG.
