@@ -179,7 +179,8 @@ class SatCheckTests(unittest.TestCase):
             'coil v0.8\n\nRelease record: records/coil/COIL_v0.8_RELEASE_RECORD.md\nRelease record SHA-256: %s\n' % ('0' * 64))
         self.assertTrue(has(self.fx.run(), 'ERROR', 'tag', 'coil-v0.8: tag message states record SHA-256'))
 
-    def _create_hho_v04_alias_tag(self, wrong_record_hash=False):
+    def _create_hho_v04_alias_tag(self, wrong_record_hash=False, publication_alias=None,
+                                  merge_alias_is_publication=False):
         """Synthetic copy of the historical tag-message layout; source OID overridden per fixture."""
         path = 'records/hho/HHO_v0.4_RELEASE_RECORD.md'
         record = '# HHO v0.4 — release record\n'
@@ -187,11 +188,13 @@ class SatCheckTests(unittest.TestCase):
         publication = self.fx.commit('hho 0.4 payload')
         merged = self.fx.commit('hho 0.4 merge')
         stated = '0' * 64 if wrong_record_hash else sha(record)
+        published_field = publication_alias if publication_alias is not None else publication
+        merged_field = publication if merge_alias_is_publication else merged
         message = ('HHO v0.4 - historical aliases\n\n'
                    'Adopted by the PI on 2026-11-14 as a register edition.\n'
                    'Release record: %s\nRelease record SHA-256: %s\n'
                    'Publication commit: %s\nMerge commit: %s\n' %
-                   (path, stated, publication, merged))
+                   (path, stated, published_field, merged_field))
         git(self.fx.repo, 'tag', '-a', 'hho-v0.4', '-m', message)
         return git(self.fx.repo, 'rev-parse', 'refs/tags/hho-v0.4')
 
@@ -220,6 +223,25 @@ class SatCheckTests(unittest.TestCase):
         with mock.patch.dict(sat_check.HISTORICAL_FORMAT_TAG_OIDS, {'hho-v0.4': oid}):
             rep = self._check_hho_v04_fixture()
         self.assertTrue(has(rep, 'ERROR', 'tag', 'tag message states record SHA-256'))
+
+    def test_pinned_hho_v04_rejects_nonancestor_publication_commit(self):
+        # The alias names a real, existing commit on a sibling branch, not in the tag's ancestry.
+        git(self.fx.repo, 'checkout', '-b', 'unrelated-publication')
+        outside = self.fx.commit('unrelated side commit')
+        git(self.fx.repo, 'checkout', 'main')
+        oid = self._create_hho_v04_alias_tag(publication_alias=outside)
+        with mock.patch.dict(sat_check.HISTORICAL_FORMAT_TAG_OIDS, {'hho-v0.4': oid}):
+            rep = self._check_hho_v04_fixture()
+        self.assertTrue(has(rep, 'ERROR', 'tag', 'Publication commit missing or outside tagged history'))
+        self.assertFalse(has(rep, 'ERROR', 'tag', 'historical merge commit differs'))
+
+    def test_pinned_hho_v04_requires_merge_alias_equal_tag_target(self):
+        # The alias is a valid ancestor but not the tag target. An ancestry check alone passes.
+        oid = self._create_hho_v04_alias_tag(merge_alias_is_publication=True)
+        with mock.patch.dict(sat_check.HISTORICAL_FORMAT_TAG_OIDS, {'hho-v0.4': oid}):
+            rep = self._check_hho_v04_fixture()
+        self.assertTrue(has(rep, 'ERROR', 'tag', 'historical merge commit differs from annotated tag target'))
+        self.assertFalse(has(rep, 'ERROR', 'tag', 'Merge commit missing or outside tagged history'))
 
     def test_lightweight_tag_is_error(self):
         write(self.fx.repo, 'records/abc/ABC_v0.11_RELEASE_RECORD.md', '# ABC v0.11 — release record\n')
