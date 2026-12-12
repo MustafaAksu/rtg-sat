@@ -4,7 +4,7 @@ A satellite study is inspired by RTG or related to it but is not part of the RTG
 
 **Base rules.** Unless this page says otherwise, a satellite study follows `rtg-corpus/CONVENTIONS.md` and the DSN Methodology it points to, read at the tag `methodology-v1.4`. That covers the live file, release making, evidence and who writes where. A study may adopt a lighter layout than a DSN (for example a session ledger), stated in its `REGISTRY.md` row. Where this page and those rules differ, this page governs inside `rtg-sat`.
 
-*Status: adopted by the PI on 9 Nov 2026 (text as merged in PR #1, 6 Nov 2026, with the §4/§7 corrections of PR #2, amended by PR #12). The tag-message rule in §2, the `tools/` and `records/sat/` rows in §1, and the LIT admission in §6 were added by a later maintenance pull request and are in force from its merge.*
+*Status: adopted by the PI on 9 Nov 2026 (text as merged in PR #1, 6 Nov 2026, with the §4/§7 corrections of PR #2, amended by PR #12). The tag-message rule, `tools/` and `records/sat/` locations, and LIT admission were adopted through PR #63. Shared LOG §0, the SAT stream routes and the read-only LOG checker/test were adopted through PR #101, merged 12 Dec 2026 (`8192639bd7890cb917df95875d7c65d4578bed81`). This status line is navigation, not scientific adoption.*
 
 ## 0. Shared stream LOG — session entry
 
