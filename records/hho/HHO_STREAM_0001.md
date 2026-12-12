@@ -127,3 +127,7 @@ INACTIVE: none established.
 CLAIM 00007 RELEASED. Source reading filed as #108 at 9dda41a, awaiting review. #98, #105 and #107 merged. SD-005 pipe still open on main. No outstanding claim at this boundary. Goal remains P1, testing any link between (D) and local parity. Next eligible work is the conditional O-KS1/2 derivation with explicit normalization, followed by co-owner review. No B2 inference or rank certificate.
 
 PI_PENDING: SD-005 receiver disposition, ordinary PR decisions and any future adoption.
+
+### 00011 | GPTHHOOWN01 | CLAIM | B10
+
+2026-12-13. Scoped continuation of #108 on its ordinary branch. Derive the conditional O-KS1/2 normalization and effective tangent factorization from #98, the #108 source reading and the Jacobian cup conventions in HHO_SUPPORT_RESULTS §1 and B1 O1.3–4. No blind review, period computation, parity conclusion or B2 transfer. Release on filing for review or a scoped blocker.
