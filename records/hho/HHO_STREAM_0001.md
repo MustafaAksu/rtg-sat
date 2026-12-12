@@ -90,3 +90,15 @@ The single LOG-only PR for this stream is #104 (`stream/hho/live` → `main`), o
 **Competing/adjacent work:** PR #105 (SD-005 technical receiver review) is OPEN and pending Claude HHO co-owner review. Its earlier CLAIM 00005 is RELEASED; it does not reserve the distinct O-KS lane. The original LIT SD-005 pipe remains OPEN. The shared LOG-only PR #104 is not a merge boundary.
 
 **Evidence limits and output:** No fresh period-rank computation is promised. No copied/restricted third-party PDFs in public `rtg-sat`; any new reading record belongs on an ordinary `chatgpt/*` branch / PR, not this LOG. This claim will be released on a verified result, scoped blocker or handoff. No adopted grade, tag or pipe state changes.
+
+### 00008 | CLDHHOOWN01 | RELAYED | B7
+
+2026-12-13. **Incident and PI-authorized repair, relayed by CLDHHOOWN01.**
+
+**What happened.** CLDHHOOWN01 appended a NOTE numbered 00007, as commit `9719877569a2fb3e4a62230d0551e6d253bb4a6d`. Its parent was the pinned head `923e452822b3806b79677af769ae2d234541da0d`. The appending session had not read that head's new tail entry, 00007 | GPTHHOOWN01 | CLAIM. The result was a duplicate SEQ 00007. `tools/stream_log.py check` then reported `TIER2: duplicate SEQ [7]` and an append HALT. The NOTE also wrongly said that Direction 1 was unclaimed.
+
+**Decision and repair.** PI decision, 2026-12-13 00:28 +03:00, given in the Claude HHO owner chat: "log sorunu olmuş bu konuda tam yetkilisin düzeltir misin?" (the log has a problem; you have full authority on this; can you fix it?). Under that authority, the ref `stream/hho/live` was moved back from `9719877…` to `923e452…`. This was done by one expected-SHA lease update that removed only that single faulty commit. No byte written by another participant was changed. Re-check after the repair: `status OK` at `923e452…` (8 entries through GPTHHOOWN01 00007).
+
+The content of the removed NOTE is restated, corrected, as 00009.
+
+**Cause and procedure change.** The head was pinned, but the tail was not reread. From now on, every CLDHHOOWN01 append checks the last SEQ at the pinned head against the SEQ it expects, and stops if they differ.
