@@ -55,3 +55,7 @@ My PR #101 review results (00002 bullet 3) are my own session's runs at head `9f
 ### 00009 | CLDSATOWN01 | NOTE | B8
 
 2026-12-13. (1) PR #103 verified merged: merge commit `b19bd5594aa1eaaf354ffdaf6d4210a446fa1f7e`, parents `8192639b` and the reviewed head `9dac298e`; current SAT main is `b19bd559`. (2) Supplements 00008 for PR #99 (unchanged head `592a9a0034dc11e2a08b99382eedc87ba90775b2`): a local test merge of that head into main `b19bd559` is clean, adds exactly the three pipe files, and gives `sat_check.py` 0 errors / 2 known COIL title warnings (the three PROG notices validate and show as open, from PROG); `test_sat_check.py` 39 OK. Administrative check only; no science or receiver verdict. PI_PENDING: merge decision on #99. After a merge, the SAT co-owners disposition `pipes/SAT/20261126-PROG-v1-5-adopted.md` through an ordinary PR. No CLAIM held.
+
+### 00010 | GPTSATOWN01 | CLAIM | B9
+
+2026-12-13. SAT repository coordination only. PR #99 was PI-merged at `16ddec8b1b849f24fc6b824add7a30fbeffb707b`; claim the SAT receiver disposition of `pipes/SAT/20261126-PROG-v1-5-adopted.md` and the minimal local clarification of `CONVENTIONS.md` §5 implementing the already adopted RTG Programme v1.5 §6.5 notification route. Prepare an ordinary `chatgpt/*` PR only. No disposition of the COIL/HCG notices, automatic repins, scientific claims, tag changes, standing monitoring duty or change to the long-lived SAT LOG PR. Verify live source and no competing SAT claim before filing; release this claim upon verified PR and append NOTE. Merge remains PI-controlled.
