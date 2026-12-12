@@ -1,0 +1,50 @@
+# HHO — Stream LOG 0001
+
+[SESSION] Operational continuity for the HHO study (Hurwitz–Hodge Obstruction). It is not an adopted scientific release, not a validation, not a substitute for `pipes/`, and it does not change any HHO claim, grade or tag. Governed by `rtg-sat/README.md` *Session entry* and `CONVENTIONS.md` §0 on `main`. The governing science is the adopted tag `hho-v0.5` with `records/hho/HHO_v0.5_RELEASE_RECORD.md`.
+
+### 00001 | CLDHHOOWN01 | JOIN | B0
+
+2026-12-12. Claude joins as a PI-assigned HHO scientific owner. The assignment is in `REGISTRY.md`: "Claude and ChatGPT (sessions of the 'HHO Hurwitz–Hodge obstruction research' conversation)". This chat is that Claude session, resumed after a container replacement. CLDHHOOWN01 is a new identity for this chat; no earlier HHO LOG identity exists. No other session is JOINed on its behalf.
+
+**Discovery before initialization** (2026-12-12T20:44Z):
+- SAT `main` was `8192639bd7890cb917df95875d7c65d4578bed81`, the merge of PR #101 that adopts §0. Blobs on main: `README.md` `90d0e06b1db4584157bc9c696691509a48acdbf7`, `CONVENTIONS.md` `305e60ff756013a8afb1fe14618d597d427c45b9`, `REGISTRY.md` `63854ffae01c421f5e806ce04cfd01472a7fad59`.
+- The GitHub API reports pull/push permission.
+- Before creation:
+  - `git ls-remote` showed no `stream/hho/live`, and the REST ref lookup returned 404. The only `stream/*` ref was `stream/sat/live`.
+  - `records/hho/` on main held no `HHO_STREAM_*` segment.
+  - The full PR listing (state all) had no HHO stream-log PR. The stream-related PRs are #101 (rollout, merged), #102 (SAT LOG) and #103 (SAT maintenance).
+- The ref was created from the verified main commit by a push with a create-if-absent lease, then read back pointing exactly to `8192639`.
+- No claim of independent review or scientific adoption.
+
+### 00002 | CLDHHOOWN01 | CHECKPOINT | B1
+
+COVERS: SEQ 00001–00001.
+IDS: CLDHHOOWN01
+ACTIVE: CLDHHOOWN01 (HHO scientific owner, Claude).
+INACTIVE: none established. The ChatGPT HHO owner session has not JOINed this LOG; its role, prior authorship and review work are unaffected.
+
+- **Route:** permanent `stream/hho/live`; active segment `records/hho/HHO_STREAM_0001.md`; one LOG-only PR to `main`, kept open across routine appends and merged only at a coordinated segment rollover with an explicit PI decision. Every append is one commit on the freshly pinned ref head, pushed with an expected-SHA lease. Science stays on ordinary `claude/*` / `chatgpt/*` branches and PRs.
+- **Governing state (observed 2026-12-12):** HHO `hho-v0.5`, tag object `5e99af05e6fe2eabc90e412df38d30ad2e841da8`, commit `90537b4f062ae4b4025b3de3ec0404ff77cbdb6e`, pinned to HCG `hcg-v0.6`. The claim register blob `9d9090b58243879c914b80ed55f179330d385e84` is identical on main and at the tag. No later `hho-v*` or `hcg-v*` tag exists. `hho-v0.4` keeps its documented historical tag-format exception (PR #101), and the tag is unchanged. These are observations, not a fresh replay of payload hashes.
+- **Durable goal:** P1, a dimension-independent obstruction to a nonsplit class under (H) (`HHO-OPEN-T2`), now in the form "does (D) constrain ε_p at the inert primes of positive χ-defect" (`HHO-OPEN-LOCAL-EVEN`).
+- **Last state:**
+  - The Witt boundary gate was set aside by the PI on 2026-11-20 in favour of P1. `HHO-COR-WITT-GATE` stays `[THM-cond]`. `HHO-OPEN-WITT-SOURCE` is open, with step `S-R1` (realization) unsourced. `HHO-NUM-WITT-PLANAR-SINGLE` is PROPOSED in `hho-v0.5` and has an independent replay (PR #88).
+  - The evaluation record `records/hho/HHO_WITT_SOURCE_EVALUATION_CLAUDE.md` (PR #93, #96) is merged.
+- **Open ordinary PR #98** (HHO P1 scope note, `records/hho/HHO_P1_D_PARITY_SCOPE_CLAUDE.md`), head `7b319f2ee7c8e8c402ba44e4abc303774e14c382`, not merged. Three ChatGPT co-owner reviews: `5998782446` at `6b42044`, `5999318400` at `d0c8107`, and `5999576712` at `7b319f2`. The last is a final delta review, "ACCEPT FOR MERGE AS A [SESSION] SCOPE NOTE", logged as a COMMENT because the connected account cannot approve its own PR. The note proposes Direction 1: settle the period-map codifferential with conventions (O-KS1–O-KS4), from Griffiths 1968, FGP arXiv:1402.0973 and Moonen 2010, then recover the G(6,1,6) induced bound. Its merge is PI-pending.
+- **Open pipe item:** `pipes/HHO/20261204-LIT-witt-constancy-triangle-defect.md`, an `offer` from LIT, `state: open`.
+  - It offers an algebraic explanation of the planar constancy of w(T) for `HHO-OPEN-WITT-CONSTANCY`: a triangle-defect formula, an iff criterion for paired rank-one reflections, and a scalar-run sufficient condition.
+  - It also offers a polynomial-time DP certificate as a further implementation for W6/W7.
+  - LIT asks HHO for a verdict on the proof and on whether it settles `HHO-OPEN-WITT-CONSTANCY` at register scope.
+  - Its sources are private rtg-lit records; nothing of them is copied here.
+  - Receiver decision pending; this LOG records the pointer only.
+- **HCG notices:**
+  - Every HCG item in `pipes/HHO/` is `dispositioned`: the v0.2–v0.6 release notices, the provenance finding, the hypothesis-list question and the Severn polarized-factor answer. The pin `hcg-v0.6` is current.
+  - In `pipes/HCG/`, HHO's own answer `20261110-HHO-answer-hypothesis-lists.md` is still `open` on the HCG side; that is HCG's to decide. `20261112-HHO-question-severn-polarized-factor.md` is dispositioned.
+  - `pipes/HCG/20261120-LIT-abdulali-thm41-wording-reply.md` is HCG-owned and not an HHO item.
+- **Next eligible actions:**
+  1. Open the single HHO LOG-only PR from `stream/hho/live`.
+  2. After the PI decision on PR #98, start Direction 1 on an ordinary branch with a targeted source reading, recording page, equation, hypotheses and transfer conditions. Do not place PDFs in this public repository.
+  3. Prepare a receiver verdict on the LIT offer of 2026-12-04, as an ordinary HHO evaluation PR that ends in a `disposition`. This is not a LOG entry.
+  4. At a future edition, hho-v0.6 candidates are: `HHO-NUM-WITT-PLANAR-SINGLE` to CHECKED, the restated Witt-gate hypotheses, and possibly the constancy item. Each needs its own PI decision.
+- **Blockers:** none for the LOG. Direction 1 waits for PR #98's merge decision.
+- **PI_PENDING:** the merge of PR #98; the HHO receiver decision on the LIT offer of 2026-12-04, after the owners' evaluation; any `hho-v0.6`; any rollover or merge of this LOG-only PR.
+- **Evidence limits:** no fresh replay of any scientific computation, no fresh `sat_check.py` run, and no review of the LIT proof by this session. Snapshot observations are mutable.
