@@ -61,6 +61,8 @@ PI adoption: <date and where the decision is recorded>
 
 The tagger name identifies the PI, or states that the publication was PI-authorized and automated; it is not a system account name. The 16 tags published before this rule (`coil-v0.1`–`coil-v0.9`, `hcg-v0.2`–`hcg-v0.5`, `hho-v0.1`–`hho-v0.3`) stay as they are and are not violations.
 
+**Historical field-name deviation (not prospective precedent).** `hho-v0.4` was PI-adopted on 14 Nov 2026 and published as the annotated tag object `0783844fdb5a75d83725453204bf518fbf153b0b` on 16 Nov 2026. Its message includes the exact release-record path and SHA-256 and uses the older labels `Publication commit` and `Merge commit` plus a prose PI adoption declaration. Existing published tag bytes are immutable (§2). The read-only `sat_check.py` recognizes **only this exact tag object** as a historical format exception; it still validates its record SHA-256 and commit ancestry. A moved tag is an error. Future tags always follow the five-line template.
+
 ### 2.1 Automated publication and workflows
 
 **Automated tag publication (PI decision, 9 Nov 2026).** A release tag may be created by a repository workflow instead of by the PI in person, when all of the following hold:
