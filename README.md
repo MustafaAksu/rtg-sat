@@ -26,7 +26,7 @@ The participating session resolves its PI-assigned role and live repository stat
 Use the **byte-exact read-only** `tools/stream_log.py` from the local repository, with `tools/test_stream_log.py` for offline regression checks. For example, after a SAT live log has actually been initialized:
 
 ```bash
-python3 tools/stream_log.py resume --repo . --ref stream/sat/live --stream sat --main main
+python3 tools/stream_log.py resume --repo . --ref origin/stream/sat/live --stream sat --main origin/main
 ```
 
 A missing ref before authorized initialization is not a successful check; missing or ambiguous history in an established route is **UNVERIFIED/HALT**, never a reason to silently recreate it. The LOG ref is kept when a log-only PR eventually merges at segment rollover. Do **not** enable automatic deletion of merged PR head branches: it may delete a permanent `stream/*/live` ref. Do not mix ordinary science PRs with the long-lived LOG-only PR.
