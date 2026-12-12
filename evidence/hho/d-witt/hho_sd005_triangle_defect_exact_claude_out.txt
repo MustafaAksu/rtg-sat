@@ -1,0 +1,10 @@
+W5: N=20 d=6 dimV^G=0 sum rank(g-I)=20 product=I PASS; triangles=1140 delta histogram={0: 1140} min delta=0; planar sum-delta min/max=0/0; planar w min/max=4/4; root rank=6; independent root triples=120/120; input sha256=172766a91017aeac62e5c299a72b2c7582b0bb186c4feaa8b1906144eafb952e
+W6: N=20 d=6 dimV^G=0 sum rank(g-I)=20 product=I PASS; triangles=1140 delta histogram={0: 1140} min delta=0; planar sum-delta min/max=0/0; planar w min/max=4/4; root rank=6; independent root triples=120/120; input sha256=ae9048784171da49d7d39e13154addd9d1de291478f7af73aadbe44c1f42aedc
+W7: N=20 d=6 dimV^G=0 sum rank(g-I)=20 product=I PASS; triangles=1140 delta histogram={0: 1140} min delta=0; planar sum-delta min/max=0/0; planar w min/max=4/4; root rank=6; independent root triples=120/120; input sha256=45097b3042f30dcb746a1c0522c2375af9215957796c85f205c5b1e3c87f10ed
+P1: N=20 d=6 dimV^G=0 sum rank(g-I)=20 product=I PASS; triangles=1140 delta histogram={0: 1088, 1: 52} min delta=0; planar sum-delta min/max=2/2; planar w min/max=3/3
+P2: N=20 d=6 dimV^G=0 sum rank(g-I)=20 product=I PASS; triangles=1140 delta histogram={0: 1088, 1: 52} min delta=0; planar sum-delta min/max=2/2; planar w min/max=3/3
+P3: N=20 d=6 dimV^G=0 sum rank(g-I)=20 product=I PASS; triangles=1140 delta histogram={0: 1032, 1: 108} min delta=0; planar sum-delta min/max=2/2; planar w min/max=3/3
+Q0: N=20 d=6 dimV^G=0 sum rank(g-I)=20 product=I PASS; triangles=1140 delta histogram={0: 1140} min delta=0; planar sum-delta min/max=0/0; planar w min/max=4/4
+Q2: N=20 d=6 dimV^G=0 sum rank(g-I)=20 product=I PASS; triangles=1140 delta histogram={0: 1140} min delta=0; planar sum-delta min/max=0/0; planar w min/max=4/4
+g616.py sha256 (construction source, not imported): b07a560a751a3dd3871fb0397efc8dfe97776beb678160ba07f7b56f27baff7a
+Exact Q(omega) arithmetic; combinatorial w(T) only; not realization, LMHS, isotropy or (D).
