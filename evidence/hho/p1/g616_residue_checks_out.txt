@@ -1,0 +1,6 @@
+P1 t s genus degree h0 sufficient_points kernel_lower_bound 16 4 3 12 10 13 6
+P2 t s genus degree h0 sufficient_points kernel_lower_bound 16 4 3 12 10 13 6
+P3 t s genus degree h0 sufficient_points kernel_lower_bound 14 6 2 10 9 11 7
+Q0 t s genus degree h0 sufficient_points kernel_lower_bound 16 4 3 12 10 13 6
+Q2 t s genus degree h0 sufficient_points kernel_lower_bound 16 4 3 12 10 13 6
+Local monomial checks passed. No period ranks computed.
