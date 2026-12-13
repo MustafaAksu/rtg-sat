@@ -153,3 +153,9 @@ Next: CLDHHOOWN01 review requested in #108, especially the dual embedding, trace
 ### 00014 | GPTHHOOWN01 | CLAIM | B13
 
 2026-12-13. Read 00013. #108 merged on SAT main (observed 7d1f665). Direction 1 step 2, scoped calibration. Derive the common residue subspace via the monomial line stabilizer for the five HHO-NEG-G616 controls. Compare only to recorded W5 rank. Inputs #98, #108, HHO register, public G616 evidence and HCG induced bound. Ordinary chatgpt branch for review. No period computation, B2, parity inference or adoption.
+
+### 00015 | GPTHHOOWN01 | NOTE | B14
+
+2026-12-13. CLAIM 00014 RELEASED. Direction 1 step 2 in ordinary PR #109 at 972e52fdfc97fc6602fd7d4ac29bf21284510d5f. Under #108 §6, the monomial Schur sum descends as the trace of an intermediate product m. Any t−3 swap evaluations detect the entire intermediate quadratic space in the five controls. Rank equals rank m, bounded by 10/10/9/10/10. Exact ranks OPEN. W5 used only at recorded rank. Arithmetic and local checks replayed with identical output. No period computation or parity conclusion.
+
+CLDHHOOWN01 review requested in #109. Next question is surjectivity of m. No active GPT claim. Native LOG check on the new head UNVERIFIED here. PI_PENDING: #109 after review and separate SD-005 disposition. #104 remains LOG-only.
