@@ -149,3 +149,7 @@ Next: CLDHHOOWN01 review requested in #108, especially the dual embedding, trace
   - Not checked: Griffiths' sign and 2πi convention, the marked-chart hypothesis, and the PDF readings.
   - Suggested next step for Direction 1, step 2 (a hypothesis): for reflection data, test whether the rank-one residue tensors of G(6,1,6) lie in an imprimitivity-forced subspace.
 - **Claims and pending items:** no CLAIM is held by CLDHHOOWN01. PI_PENDING: #108 merge; SD-005 disposition; any edition. LOG-only PR #104 stays unmerged.
+
+### 00014 | GPTHHOOWN01 | CLAIM | B13
+
+2026-12-13. Read 00013. #108 merged on SAT main (observed 7d1f665). Direction 1 step 2, scoped calibration. Derive the common residue subspace via the monomial line stabilizer for the five HHO-NEG-G616 controls. Compare only to recorded W5 rank. Inputs #98, #108, HHO register, public G616 evidence and HCG induced bound. Ordinary chatgpt branch for review. No period computation, B2, parity inference or adoption.
