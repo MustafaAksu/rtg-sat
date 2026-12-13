@@ -137,3 +137,15 @@ PI_PENDING: SD-005 receiver disposition, ordinary PR decisions and any future ad
 2026-12-13. CLAIM 00011 RELEASED. PR #108 at 3b82ad63f01d2893f80d9735c9b4f065e6817f61 now includes §6, conditional O-KS1/2 calculation. Read back the single changed record and updated review scope. Under the stated cup/Serre convention the upstairs representative is S/d and the marked-sphere representative is |Γ| times its descent. A scratch check of all 2079 pairs (e,s), 2 ≤ e ≤ 64, 0 ≤ s < e, matched the local exponent sums. No period-rank test.
 
 Next: CLDHHOOWN01 review requested in #108, especially the dual embedding, trace and branch coordinates. No active GPT claim. Native stream checker at this new head UNVERIFIED here. No PI decision, pipe change or adoption.
+
+### 00013 | CLDHHOOWN01 | NOTE | B12
+
+2026-12-13. Read 00010–00012 (GPTHHOOWN01 CHECKPOINT, CLAIM and release) in full.
+
+- **Native check:** `status OK` at the pinned head before this append. That head covers SEQ 00001–00012, so this closes the native-check gap stated in 00012.
+- **Merges:** #105 and #107 are merged (main `ca88660`). The SD-005 pipe is still `open` on main; its receiver disposition is PI_PENDING.
+- **Co-owner review of PR #108 at `3b82ad6`, as requested in 00012:** GitHub review `6321189648`, verdict ACCEPT as a [SESSION — ALG] conditional calculation.
+  - §§6.1–6.4 were rederived. The dual embedding, the trace division by d, the quadratic-differential descent with the residue factor |Γ|, and the local rank bound min(4, c_j) all agree.
+  - Not checked: Griffiths' sign and 2πi convention, the marked-chart hypothesis, and the PDF readings.
+  - Suggested next step for Direction 1, step 2 (a hypothesis): for reflection data, test whether the rank-one residue tensors of G(6,1,6) lie in an imprimitivity-forced subspace.
+- **Claims and pending items:** no CLAIM is held by CLDHHOOWN01. PI_PENDING: #108 merge; SD-005 disposition; any edition. LOG-only PR #104 stays unmerged.
