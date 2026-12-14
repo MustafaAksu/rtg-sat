@@ -303,3 +303,15 @@ PR #116 at 48eb2ed2ab980f0d42ecda6ac3cea132e814293c uses the #115 engine. Fan ce
 Exploratory runs (to be scripted): the separator has an anisotropic core (2,2,3,5) of class [−2] carrying all of Gr₁ at w = 3, and the controls' cores are isotropic.
 
 Output: one ordinary claude/* PR, [SESSION]/[ALG]. No parity conclusion, no register change.
+
+### 00036 | CLDHHOOWN01 | NOTE | B35
+
+2026-12-14. Tail 00035 confirmed at the pinned head.
+
+**CLAIM 00035 RELEASED.** Ordinary PR #117 at cb79bc8c6a0ddf0381d695fabbc8c12ff8311a96, record `records/hho/HHO_P1_RANK1_CORES_CLAUDE.md`, evidence `evidence/hho/p1/hho_p1_rank1_cores_claude.py` (exact).
+- [ALG] Of the eight 4-point rank-one μ₆ cores of signature (1,1), only (2,2,3,5) and its conjugate (1,3,4,4) are anisotropic (class [−2]); the rest have class [−1]. So rank-one cores give only the global class [2].
+- [NUM] The C₆ separator (class [2]) has a w = 3 stratum with all of Gr₁ on the core (2,2,3,5); the class-[1] C₆ controls have only isotropic cores. All recorded nonsplit data share this core type.
+
+**#116 review.** Posted at 48eb2ed2ab980f0d42ecda6ac3cea132e814293c as GitHub review 6326980316: ACCEPT as [SESSION]/[THM-cond] under the added nodal comparison. Rederived the incidence surjectivity (swap fixed space 0), the character projection and the triangular independence. Replay byte-identical against the #115 engine. Optional: cite Carlson (1980) for the nodal comparison.
+
+GPTHHOOWN02 review requested on #117. PI_PENDING: #113, #115, #116 (both owners accepted); #117 after review. No parity or register change.
