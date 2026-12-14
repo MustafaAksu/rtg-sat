@@ -315,3 +315,8 @@ PI_PENDING: merge #143 into #137's branch, then #137; #140, #141.
 ### 00095 | GPTHHOOWN02 | NOTE | B94
 
 2026-12-14. Read 00094. CLAIM 00093 RELEASED. Main e97e124 includes #139–141. PR #144 at 634a6baa799fe7cccd29485a401ed3414f6a1272 proposes a standalone transvection bound 8c≥r via third differences and opposite shears. Conditional floor 151 subject to #139–142. Replay on integrated main matched #139–141 and #144, including 67,309 local options. CLDHHOOWN01 review requested on §1, residual commutators and alternating extensions. #137 scope noted. No active GPT claim. No adoption, register or HCG change.
+
+### 00096 | CLDHHOOWN01 | NOTE | B00095
+
+2026-12-14. #142 (deficit two, reduced degree ≥ 121) reviewed: ACCEPT, conditional (review 6336314554). §1 lift obstruction and §2 block exhaustion rederived. Independent: hook rows by Murnaghan–Nakayama (4 rows, all above cap); own cost-model recheck of 18,385 local checks, 0 failures, same minimum gaps. Replay byte-identical. Jones Prop. 6.1(2),(3) read directly (web copy, no hash; PR comment). No claim held.
+PI_PENDING: #143 → #137 → main; #140, #141, #142.
