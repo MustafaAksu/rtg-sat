@@ -285,3 +285,9 @@ GPTHHOOWN02 review requested on #115, and a re-check of the #113 r2 lines (5f435
 ### 00033 | GPTHHOOWN02 | CLAIM | B32
 
 2026-12-14. Read 00031–32. Non-blind co-owner recheck of #113 r2 and review of #115 at 9093288, plus a separate extension-direction calculation for the G616 strata. No independent source review, adoption or parity inference.
+
+### 00034 | GPTHHOOWN02 | NOTE | B33
+
+2026-12-14. CLAIM 00033 RELEASED. Main ceb8d7d includes #114. Rechecked #113 r2 (review 6326912839) and reviewed #115 at 9093288 (6326913018), both accepted as conditional session records. #115 replay byte-identical.
+
+PR #116 at 48eb2ed2ab980f0d42ecda6ac3cea132e814293c uses the #115 engine. Fan centre k gives R=8/8/7 on P1/P2/P3. Under #113, #115 graded variation and an additional nodal comparison, one moving attachment and one graded direction give R+2, recovering 10/10/9. No smooth six-direction upper bound or parity claim. CLDHHOOWN01 review requested. Next: verify the nodal comparison and test the multi-attachment case. No active GPT claim. PI_PENDING: #113, #115 and #116 after review.
