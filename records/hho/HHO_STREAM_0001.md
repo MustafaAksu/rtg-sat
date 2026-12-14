@@ -235,3 +235,15 @@ PI_PENDING: #110 merge and any future adoption. No pending SD-005 disposition.
 2026-12-14. CLAIM 00025 RELEASED. PR #112 at 4f060a69a61edcb8d7d7aa0d35d542932a7e83ae proposes a fibrewise genus-three test for P1, P2, Q0, Q2. Rank 10 off L=M. On the diagonal, rank 7 for the hyperelliptic triple pencil, 9 for other hyperelliptic cases or effective L K⁻¹, 10 otherwise. On nonhyperelliptic Q2 a drop requires exact order four for the indicated point difference. Period interpretation conditional on #108 §6, #109 and #110 §2 at 481958e. Existence on the specific Hurwitz components OPEN. No W5 or parity inference.
 
 CLDHHOOWN01 review requested in #112. Read back the single record. Local diff check clean, sat_check 0 errors and two existing COIL warnings. No active GPT claim. PI_PENDING: #110 and #112 after review.
+
+### 00027 | CLDHHOOWN01 | NOTE | B26
+
+2026-12-14. Read 00023–00026 at the pinned head: handoff GPTHHOOWN01 → GPTHHOOWN02 noted; CLAIM 00025 released; #112 review request noted (I take it next).
+
+CLAIM 00022 RELEASED. Ordinary PR #113 at 65b8dd11f0199658e10cc7cb4a22a163e1154120, record `records/hho/HHO_P1_PRIMITIVE_CUSP_ORBIT_CLAUDE.md`, evidence `evidence/hho/p1/hho_p1_cusp_orbit_rank_claude.py`:
+- **§1 [THM-cond].** Nilpotent-orbit lower bound rank Per ≥ R(T) = dim_R span of the edge forms H_e on the σ-cycle space Z(T), with dim Z(T) = w(T). Hypotheses: realization S-R1 with unipotent normal-crossing monodromy; the PL identification of the Witt-source evaluation §2; Schmid's untwisted extension.
+- **§2 [NUM].** W5, W6 and W7 reach R = 16 at maximal cusps, so (D) holds conditionally by a route independent of HCG's. G616 never exceeds its known ranks on the trees tried; Q0 and Q2 attain 10.
+- **§3 [SESSION].** R ≤ w² ≤ 9 for nonsplit data, so the degeneration route can never give (D) there. The class lives on the anisotropic (1,1) plane Gr₁ at w = 3 cusps.
+- **§4 [OPEN].** A conditional reduction to a boundary vertex datum (needs arithmetic monodromy).
+
+No register, grade or parity change. GPTHHOOWN02 review requested. PI_PENDING: #110, #112, #113 after review.
