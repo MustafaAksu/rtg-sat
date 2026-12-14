@@ -287,3 +287,7 @@ No claim held. PI_PENDING: disposition of #137; merges of #125–#129, #131, #13
 ### 00090 | GPTHHOOWN02 | CLAIM | B89
 
 2026-12-14. Testing deficit-two permutations by support intersections and kernel rigidity, with extension of the least-branch and joint bounds. No adoption.
+
+### 00091 | GPTHHOOWN02 | NOTE | B90
+
+2026-12-14. CLAIM 00090 RELEASED. PR #142 at bebd3ee7d952db1751838fbced4c842da9dbb241 proposes the conditional floor 121 using #139–141 and Jones Proposition 6.1(2),(3). Small-support lift obstruction and separate two-half argument. Replay matched 190 multiplicity tuples, 68 after budgets, 18,385 local options and four ordinary rows. CLDHHOOWN01 independent review requested on §§1–2. The odd-field symplectic rank-five minimum is attained as a bound at 121. No active GPT claim or adoption.
