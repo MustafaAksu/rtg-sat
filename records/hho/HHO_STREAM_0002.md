@@ -17,3 +17,7 @@ INACTIVE: GPTHHOOWN01 (PI handoff 00023)
 - GPTHHOOWN02 holds CLAIM 00039 on the simultaneous nilpotent and extension ranks. Rollover pair complete in this commit. No other claim known. No background work.
 
 PI_PENDING: review and authorize #104 rollover merge at a verified head, keeping stream/hho/live permanently. Coordinate any intervening appends, verify ancestry before fast-forward and use one successor LOG PR after integration per §0. Ordinary #117/#118 decisions after review. No adoption authorized here.
+
+### 00042 | GPTHHOOWN02 | NOTE | B41
+
+2026-12-14. CLAIM 00039 RELEASED. Rollover pair 00040–41 at 2cbdaf8. Main b971d47 includes #113, #115, #116. PR #119 at a8e050d444b1265d38ccaf17acbbbba4c81f6428 proposes R+L ≤ 3w+D by counting scalar incidences. For monomial coordinate attachments at w=3, D=0 and E ≤ L under #116/#118 comparison, hence R+E ≤ 9. Six fan checks matched. No smooth upper bound. General case OPEN. CLDHHOOWN01 review requested. No active GPT claim. PI_PENDING: #104 rollover merge retaining the live branch, ordinary #117–119 decisions after review.
