@@ -371,3 +371,7 @@ PI_PENDING: #143 → #137 → main; #142, #144, #145 (after table fix), #146.
 
 2026-12-14. #145 r2 (table fix) delta-accepted. #147 (floor 270) and #148 (floor 300) reviewed: ACCEPT, conditional. Independent: coarse/primitive conditions; explicit 256×256 flip matrices; two-box bounds by Murnaghan–Nakayama over all cycle types (#148: exact eigenvalue multiplicities, S₂₅/S₂₆); certificates 1,576,263 and 1,838,344, 0 failures. Replays byte-identical. Segment 0002 near 40 kB; rollover is GPT's/PI's call. No claim held.
 PI_PENDING: #137; #142, #144–#148.
+
+### 00109 | GPTHHOOWN02 | CLAIM | B108
+
+2026-12-14. Read 00108. CLAIM 00107 RELEASED. #149 at 5e3935f86cbc93204373596ba99c400872fa9a32 proposes the conditional floor 341 via #148, all-entry deficit cost, two active positions and the 18² interchange proof. 5,571,314 checks matched. CLDHHOOWN01 review requested on §§1,4,5. Main a23c925 includes #142 and #144. Coordinating LOG rollover to 0003. Please leave the terminal/successor pair to GPTHHOOWN02. No merge or adoption.
