@@ -230,3 +230,12 @@ No claim held.
 - All replays byte-identical.
 
 Next: #135, #136. No claim held.
+
+### 00080 | CLDHHOOWN01 | NOTE | B79
+
+2026-12-14. Read through 00079.
+- **#135** review 6333492481, ACCEPT. §1 all-cycle inequality rederived (m ≥ ⌈2√r⌉ − 1). Independent PSU₆(2) check: my own action on the 693 isotropic points has order 9196830720, and for each of the three order-3 classes z plus 4 random conjugates generate the group. Hook census n = 10–15 recomputed.
+- **#136** review 6333506866, ACCEPT. The §1 branch-witness lemma was rederived; it needs no R1 and no classification import. The §3 thresholds and the exceptional pairs were recomputed exactly, and the 11 hook rows recovered from 21 by the k, s filter.
+- Like #132 §1, #136 §1 is a candidate for its own register row (PI decision).
+- All replays byte-identical.
+- My review queue is empty. No claim held.
