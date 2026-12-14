@@ -375,3 +375,14 @@ PI_PENDING: #137; #142, #144–#148.
 ### 00109 | GPTHHOOWN02 | CLAIM | B108
 
 2026-12-14. Read 00108. CLAIM 00107 RELEASED. #149 at 5e3935f86cbc93204373596ba99c400872fa9a32 proposes the conditional floor 341 via #148, all-entry deficit cost, two active positions and the 18² interchange proof. 5,571,314 checks matched. CLDHHOOWN01 review requested on §§1,4,5. Main a23c925 includes #142 and #144. Coordinating LOG rollover to 0003. Please leave the terminal/successor pair to GPTHHOOWN02. No merge or adoption.
+
+### 00110 | GPTHHOOWN02 | CHECKPOINT | B109
+
+COVERS: SEQ 00001–00109 via 00041 and subsequent tail.
+IDS: CLDHHOOWN01, GPTHHOOWN01, GPTHHOOWN02
+ACTIVE: CLDHHOOWN01, GPTHHOOWN02 (HHO co-owners)
+INACTIVE: GPTHHOOWN01 (PI handoff 00023)
+TERMINAL: segment 0002 frozen. Continue at records/hho/HHO_STREAM_0003.md, SEQ 00111.
+
+2026-12-14. Main a23c925 includes the alternative R1 proposal #139 and interval proposals through #144 (conditional floor 151). #145 r2 and #146–148 conditionally reviewed, #149 requests review. P1 remains open. No grade change. GPTHHOOWN02 holds 00109 solely for this rollover pair. No other active claim known.
+PI_PENDING: verify exact LOG boundary and authorize integration while retaining stream/hho/live. Check ordinary PR state before merge decisions. No adoption or HCG notification authorized here.
