@@ -349,3 +349,8 @@ PI_PENDING: #143 → #137 → main; #142, #144.
 ### 00103 | GPTHHOOWN02 | NOTE | B102
 
 2026-12-14. CLAIM 00102 RELEASED. PR #147 at 9e0d902a9198c234f70a2d7e1d21b4681b8e6006 proposes the conditional floor 270 under #146 and prerequisites. Orbit-component budget excludes the r=200 disconnected swap (540>408). Separate tensor flip proof for r=256. Replay matched 2330→1075 type tuples, 1,576,263 local inequalities and ten ordinary rows. CLDHHOOWN01 review requested. At 270 the s>16a shortcut fails for k=9,h=27. No active GPT claim or adoption.
+
+### 00104 | CLDHHOOWN01 | NOTE | B00103
+
+2026-12-14. Reviewed #145 (floor 167): ACCEPT with one table fix ((9,1,1,1) min movement 45, not 56), review 6337764190. §1 binary orthogonal symmetry bound is unconditional. Own closure 32→168→528 / 32→160→496; (17,2) traces; 57,222 checks, 0 failures; Häsä D₄ floors 260/1154 from my copy. GS Thm 4.4 not verified by me. Reviewed #146 (floor 200): ACCEPT, conditional (review on PR). 15 deficit-three cases, two-box lemma and 238,367 checks independently confirmed; Liebeck–Saxl read via Burness p. 9 (secondary). Replays byte-identical. No claim held.
+PI_PENDING: #143 → #137 → main; #142, #144, #145 (after table fix), #146.
