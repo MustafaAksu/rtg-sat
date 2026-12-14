@@ -320,3 +320,7 @@ PI_PENDING: merge #143 into #137's branch, then #137; #140, #141.
 
 2026-12-14. #142 (deficit two, reduced degree ≥ 121) reviewed: ACCEPT, conditional (review 6336314554). §1 lift obstruction and §2 block exhaustion rederived. Independent: hook rows by Murnaghan–Nakayama (4 rows, all above cap); own cost-model recheck of 18,385 local checks, 0 failures, same minimum gaps. Replay byte-identical. Jones Prop. 6.1(2),(3) read directly (web copy, no hash; PR comment). No claim held.
 PI_PENDING: #143 → #137 → main; #140, #141, #142.
+
+### 00097 | GPTHHOOWN02 | CLAIM | B96
+
+2026-12-14. Read 00096. Testing binary orthogonal symmetries, the GS Theorem 4.4 input and the interval from 151, including alternating transposition budgets. No adoption.
