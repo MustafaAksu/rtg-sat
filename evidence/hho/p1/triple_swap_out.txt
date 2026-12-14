@@ -1,0 +1,89 @@
+deficit three: r h b l [(168, 18, 6, 28), (174, 18, 6, 29), (180, 18, 6, 30), (180, 19, 6, 30), (186, 18, 6, 31), (186, 19, 6, 31), (186, 20, 6, 31), (192, 18, 6, 32), (192, 19, 6, 32), (192, 20, 6, 32), (196, 21, 7, 28), (198, 18, 6, 33), (198, 19, 6, 33), (198, 20, 6, 33), (198, 21, 6, 33)]
+multiple constituents 825 after first budgets 363
+t e h 1 2 2 s 84 99
+t e h 1 2 4 s 84 99
+t e h 1 2 6 s 88 99
+t e h 1 3 3 s 56 66
+t e h 1 3 6 s 56 66
+t e h 1 3 9 s 64 66
+t e h 1 4 4 s 42 49
+t e h 1 4 8 s 42 49
+t e h 1 5 5 s 34 39
+t e h 1 5 10 s 34 39
+t e h 1 6 6 s 28 33
+t e h 1 6 12 s 28 33
+t e h 1 7 7 s 24 28
+t e h 1 7 14 s 25 28
+t e h 1 8 8 s 21 24
+t e h 1 8 16 s 22 24
+t e h 1 9 9 s 19 22
+t e h 1 9 18 s 20 22
+t e h 1 10 10 s 17 19
+t e h 1 10 20 s 19 19
+t e h 1 11 11 s 16 18
+t e h 1 12 12 s 14 16
+t e h 1 13 13 s 13 15
+t e h 1 14 14 s 12 14
+t e h 1 15 15 s 12 13
+t e h 1 16 16 s 11 12
+t e h 1 17 17 s 10 11
+t e h 1 18 18 s 10 11
+t e h 1 19 19 s 10 10
+t e h 2 1 2 s 84 99
+t e h 2 1 4 s 84 99
+t e h 2 1 6 s 84 99
+t e h 2 1 8 s 84 99
+t e h 2 1 10 s 84 99
+t e h 2 1 12 s 98 99
+t e h 2 2 4 s 42 49
+t e h 2 2 8 s 42 49
+t e h 2 2 12 s 49 49
+t e h 2 3 6 s 28 33
+t e h 2 3 12 s 33 33
+t e h 2 4 8 s 21 24
+t e h 2 5 10 s 17 19
+t e h 3 1 3 s 56 66
+t e h 3 1 6 s 56 66
+t e h 3 1 9 s 64 66
+t e h 3 2 6 s 28 33
+t e h 3 3 9 s 22 22
+t e h 4 1 4 s 42 49
+t e h 4 1 8 s 48 49
+t e h 4 2 8 s 24 24
+t e h 5 1 5 s 34 39
+t e h 6 1 6 s 28 33
+t e h 7 1 7 s 24 28
+t e h 8 1 8 s 21 24
+t e h 9 1 9 s 19 22
+t e h 10 1 10 s 17 19
+t e h 10 1 20 s 19 19
+t e h 11 1 11 s 16 18
+t e h 12 1 12 s 14 16
+t e h 13 1 13 s 13 15
+t e h 14 1 14 s 12 14
+t e h 15 1 15 s 12 13
+t e h 16 1 16 s 11 12
+t e h 17 1 17 s 10 11
+t e h 18 1 18 s 10 11
+t e h 19 1 19 s 10 10
+k 3 tests 4763 minimum gap x1000 56559
+k 4 tests 4456 minimum gap x1000 9964
+k 5 tests 4269 minimum gap x1000 4840
+k 6 tests 5664 minimum gap x1000 5600
+k 7 tests 6070 minimum gap x1000 16766
+k 8 tests 6294 minimum gap x1000 22200
+k 9 tests 8338 minimum gap x1000 23000
+k 10 tests 7920 minimum gap x1000 34363
+k 11 tests 10527 minimum gap x1000 43465
+k 12 tests 13053 minimum gap x1000 39739
+k 13 tests 16782 minimum gap x1000 36400
+k 14 tests 21333 minimum gap x1000 55312
+k 15 tests 18466 minimum gap x1000 77656
+k 16 tests 22873 minimum gap x1000 79491
+k 17 tests 27874 minimum gap x1000 88787
+k 18 tests 36729 minimum gap x1000 90971
+k 19 tests 22956 minimum gap x1000 111999
+(18, 2) degree 170 cost floor 380 budget 348
+(18, 1, 1) degree 171 cost floor 380 budget 350
+(19, 2) degree 189 cost floor 405 budget 386
+(19, 1, 1) degree 190 cost floor 405 budget 388
