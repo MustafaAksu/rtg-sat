@@ -1,0 +1,22 @@
+P1 centre 0
+block 0 actors [] leaf 1 column phase 5
+block 1 actors [0] leaf 2 column phase 5
+block 2 actors [1] leaf 3 column phase 3
+block 3 actors [2] leaf 4 column phase 3
+block 4 actors [3] leaf 5 column phase 2
+block 5 actors [0, 4] leaf 1 column phase 4
+block 6 actors [0, 1, 2] leaf 2 column phase 4
+block 7 actors [1, 2, 3] leaf 3 column phase 0
+positive braid length 576 multiplicities [(1, 2), (2, 2), (3, 2), (4, 1), (5, 1)]
+w 3 R 3
+P2 centre 3
+block 2 actors [] leaf 2 column phase 2
+block 1 actors [2] leaf 1 column phase 2
+block 0 actors [1] leaf 0 column phase 3
+block 3 actors [] leaf 4 column phase 0
+block 4 actors [3] leaf 5 column phase 5
+block 5 actors [4] leaf 0 column phase 2
+block 6 actors [] leaf 1 column phase 1
+block 7 actors [3] leaf 2 column phase 5
+positive braid length 236 multiplicities [(0, 2), (1, 2), (2, 2), (4, 1), (5, 1)]
+w 3 R 3
