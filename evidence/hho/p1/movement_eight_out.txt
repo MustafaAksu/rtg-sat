@@ -1,0 +1,11 @@
+total 4398 sixth 3156 disconnected 1030
+minimum 1 D = 1,2,4 80 0 0
+minimum 2 D = 1,2,4 721 61 0
+minimum 3 D = 1,2,4 478 0 0
+minimum 4 D = 1,2,4 454 52 6
+minimum 5 D = 1,2,4 114 4 0
+minimum 6 D = 1,2,4 100 20 0
+minimum 7 D = 1,2,4 36 0 0
+A 14 nonstandard ordinary floor 77
+A 15 nonstandard ordinary floor 90
+block, tensor and trace checks passed
