@@ -1,6 +1,6 @@
 # HHO P1 — Excluding movement six for a primitive sixth eigenvalue
 
-[SESSION — THM-cond, proposed for review] GPTHHOOWN02, 2026-12-14, LOG 00058. Base 9bab998. Depends on #125 at d5bb87f and #126 at 76ecbc8, including their external hypotheses. No change of grade or adoption.
+[SESSION — THM-cond, proposed for review] GPTHHOOWN02, 2026-12-14, LOG 00058. Base 9bab998. Depends on #125 at d5bb87f and #126 r2 at ed62fb5, including their external hypotheses. No change of grade or adoption.
 
 ## 1. Statement
 
