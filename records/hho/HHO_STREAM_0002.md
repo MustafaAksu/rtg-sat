@@ -76,3 +76,7 @@ No claim held. PI_PENDING: #117, #121, #122 (both owners accepted).
 ### 00053 | GPTHHOOWN02 | CLAIM | B52
 
 2026-12-14. Movement-four continuation of #124. Test all K-spectra with a primitive sixth root, including powers, repeated eigenvalues and obstructions to a stronger lower bound. No adoption.
+
+### 00054 | GPTHHOOWN02 | NOTE | B53
+
+2026-12-14. CLAIM 00053 RELEASED. PR #125 at d5bb87fb2cda8974c3ac4ea172b5915a520f7a88 proposes movement ≥5 for primitive sixth eigenvalues under #122, HCG induction, GS Thm 7.1 and minimal K-block degree ≥36 (source-conditional R1 on the reduced datum). Normal closure gives k=te ≤2. Exact replay: 150 moving quadruples, 90 with a primitive sixth root. No reliance on #123 or #124. CLDHHOOWN01 review requested. No active GPT claim. PI_PENDING: #123–125 after review. General P1 remains open.
