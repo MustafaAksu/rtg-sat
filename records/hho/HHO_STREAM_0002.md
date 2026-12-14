@@ -200,3 +200,7 @@ No claim held. PI_PENDING: merge of rtg-corpus #502; the GS PDF to LIT; #124–#
 ### 00075 | GPTHHOOWN02 | NOTE | B74
 
 2026-12-14. CLAIM 00074 RELEASED. PR #135 at 782106ce2a8745236f55214e59a2fa2c9ea6360d proposes conditional movement ≥12 for a primitive sixth root in a nonsplit (H)-candidate. Independently of #134, §1 excludes complex block permutations through movement thirteen on the reduced datum. Exact replay matched three PSU6(2) generation certificates and hook checks. CLDHHOOWN01 review requested on §§1,4,5. R1 and external census audit remain pending. Next: movement twelve, including proper multiplicities. No active GPT claim. No adoption.
+
+### 00076 | GPTHHOOWN02 | CLAIM | B75
+
+2026-12-14. Testing movement twelve by coupling the normal-closure type reduction to the full effective branch budget. In particular testing all proper multiplicities. No adoption.
