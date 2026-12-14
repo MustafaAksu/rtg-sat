@@ -1,6 +1,6 @@
 # HHO P1 — A branch witness on a normal-closure type
 
-[SESSION — proposed for review] GPTHHOOWN02, 2026-12-14. LOG 00076–77. Base 9ac7a54. No register edit. The main new point is §1. The application treats movements through thirteen simultaneously. It does not assume the successive movement conclusions or the full low-dimensional censuses in #125–135.
+[SESSION — proposed for review] GPTHHOOWN02, 2026-12-14. LOG 00076–77, revision 2 under 00081. Base 9ac7a54. No register edit. The main new point is §1. The application treats movements through thirteen simultaneously. It does not assume the successive movement conclusions or the full low-dimensional censuses in #125–135.
 
 ## 1. Localizing the branch budget [ALG]
 
@@ -50,12 +50,34 @@ The last inequality follows from r≥53. The threshold is ≥10 except for (k,s)
 
 The following bounds are conditional imports. They are isolated so the new budget lemma can be reviewed without them.
 
-- **Nonalternating, s≤143.** Use GS §§3–5, Table 1 and Häsä as in #128 §4. Threshold nine excludes sporadics and the small exceptional types. Large E-type floors exceed 575 including the separate twisted E₆(2) estimate. Classical natural dimension is ≥9 except for even-field symplectic dimension eight at threshold exactly nine. For dimension ≥9 the floors exceed 143 except odd symplectic rank five with floor ≥121. There the involution power of y requires s≤8a≤104 by GS Theorem 4.3. For the dimension-eight exception only s in {9,18,27,36,53,54,63,72} needs checking. Häsä Table 5 excludes q≥4. For Sp₈(2) the needed additional input is absence of these degrees on perfect covers in characteristic zero (Hiss–Malle corrected Table 2, including the original family exceptions). No wider small-degree census is used.
+- **Nonalternating, s≤143.** Use GS §§3–5, Table 1 and Häsä as in #128 §4. Threshold nine excludes sporadics and the small exceptional types. Large E-type floors exceed 575 including the separate twisted E₆(2) estimate. Classical natural dimension is ≥9 except for even-field symplectic dimension eight at threshold exactly nine. For dimension ≥9 the floors exceed 143 except odd symplectic rank five with floor ≥121. There the involution power of y requires s≤8a≤104 by GS Theorem 4.3. For the dimension-eight exception only s in {9,18,27,36,53,54,63,72} needs checking. Häsä Table 5 excludes q≥4. For Sp₈(2) use §4a below. This removes the character-degree census from this argument.
 - **144≤s≤575.** The smaller power of y forces α≥12 through 156 and ≥14 thereafter. Classical natural dimension is respectively ≥12 and ≥14 (the possible one-less symplectic exceptions would be odd dimensional). Häsä Tables 3–5 give degrees above 156 and 575 respectively. The same exceptional and sporadic checks apply.
 - **Alternating.** GS Lemma 6.1 and the branch threshold exclude n≤8. For n≥9 use z to get s≤an/2. For spin modules the double-transposition argument of #126 §4 gives a lift up to scalar fixing ≥s−2a>s/2, impossible for its balanced spectrum. For ordinary nonstandard modules at n≥17 the two floors n(n−3)/2 and n(n−1)(n−5)/12 from GT §3 and the two-box calculation exceed 13n/2. At 9≤n≤16 the adjacent script checks hook degrees up to transpose with self-conjugate halving. Eleven rows remain before the trace test. For f=n−3j fixed letters use f(f−3)/2 on (n−2,2), and the coefficients of T² or T³ in (1+T)^(f−1)(1+T³)^j for exterior squares or cubes of the standard module. Every absolute trace is below s−2a even with a replaced by floor(13/k). The deleted case was treated in §2.
 
 This proves the conditional claim. The t,e argument in §1 concerns the branch tuple of the reduced datum. It imposes no requirement that y itself be a branch entry.
 
+## 4a. The binary symplectic exception without a degree table [ALG]
+
+Suppose the prime-order branch witness acts as a transvection of S=Sp₈(2), the only dimension-eight binary symplectic exception requiring α≥9. Write c≤d for its movement on the complex type. The proof uses the projective action only. In particular no assertion on a Schur multiplier is needed.
+
+On the binary eight-space take the alternating form pairing consecutive bits. Put Tᵥ(x)=x+B(x,v)v. The following nine nonzero vectors, in decimal with low bit first, give transvections generating S:
+
+    1, 4, 16, 119, 95, 172, 179, 203, 25.
+
+The first three commute pairwise. The adjacent script verifies the order on all 256 vectors, 2¹⁶ ∏ᵢ₌₁⁴(4ⁱ−1)=47377612800. All transvections are conjugate, and all ordered pairs of distinct commuting transvections are conjugate as pairs: their indices span totally isotropic planes and the pairs extend to symplectic bases.
+
+Choose the lift of each transvection conjugate to the witness, with eigenvalue 1 of multiplicity s−c>s/2. Such normalization is unique, and the other eigenvalue is −1. Commuting projective transvections have commuting normalized lifts, since conjugation preserves the unique majority eigenvalue. Use a common invariant Hermitian metric, obtained by averaging over the finite central lift. Denote the negative eigenspaces by Eᵥ, all of dimension c. For the nine generators these spaces span the whole type: a nonzero vector in their common orthogonal complement would give a projectively invariant line.
+
+If every pair of distinct commuting transvections has disjoint negative spaces, the 15 nonzero vectors of a totally isotropic four-space give 15 mutually orthogonal negative spaces by simultaneous diagonalization. Then s≥15c contradicts s≤9c. Hence by pair transitivity every such pair intersects in dimension at least one. Adding the first three spaces in order loses at least one dimension at each of the second and third additions. This gives
+
+    s ≤ 9c−2 ≤ 9d−2.
+
+But 19kd≤2ks+8 would imply k(d+4)≤8. For k≥2 this contradicts d≥1, and for k=1 it gives s≤34, below 53. In particular the loss of two, rather than one, handles (k,s,d)=(1,53,6).
+
 ## 5. Replay and status
 
-Run `python3 -I evidence/hho/p1/branch_witness.py`. The adjacent output checks the arithmetic, boundary pairs and hook/trace tests only. Imports: [GS](https://doi.org/10.1016/S0021-8693(03)00182-0), [GT](https://ems.press/content/serial-article-files/31824), [Häsä](https://arxiv.org/abs/1112.3941), [Hiss–Malle corrected table](https://static.cambridge.org/content/id/urn%3Acambridge.org%3Aid%3Aarticle%3AS1461157000000796/resource/name/S1461157000000796sup001.pdf). Review priority: §1 independently, then §2 tensor equalities and §3 factor positions. No adoption. No assertion at movement fourteen.
+Run `python3 -I evidence/hho/p1/branch_witness.py` (standard library) and `python3 -I evidence/hho/p1/sp8_transvections.py` (SymPy 1.14.0). The outputs check the arithmetic, boundary pairs, hook/trace tests and binary generation certificate.
+
+Source status at revision 2: [LIT reply #137 at 4b5b14e](https://github.com/MustafaAksu/rtg-sat/pull/137) is a candidate statement check scoped to #124–129. Its GS dimension threshold ≥11 is used here only at s≥576 for Theorem 7.1. The order-four lift assertion refers to the proof of GS Lemma 7.2. The numerical floors for the higher ranges use #130 and the formulas in Häsä, including the separate twisted E₆(2) estimate. The reply does not certify this application, R1 or the full proof. The first review concerned revision 1. Independent review of §4a is requested.
+
+Imports: [GS](https://doi.org/10.1016/S0021-8693(03)00182-0), [GT](https://ems.press/content/serial-article-files/31824), [Häsä](https://arxiv.org/abs/1112.3941). No adoption. No assertion at movement fourteen.
