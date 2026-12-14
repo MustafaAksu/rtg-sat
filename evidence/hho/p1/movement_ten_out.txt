@@ -1,0 +1,11 @@
+total 18588 sixth 13950 disconnected 4398
+minimum 1 D=1,2,5 184 0 0
+minimum 2 D=1,2,5 2909 192 0
+minimum 3 D=1,2,5 2206 0 0
+minimum 4 D=1,2,5 2267 250 0
+minimum 5 D=1,2,5 266 12 4
+minimum 6 D=1,2,5 775 120 0
+minimum 7 D=1,2,5 158 0 0
+minimum 8 D=1,2,5 136 27 0
+minimum 9 D=1,2,5 46 0 0
+block, tensor, trace and generation inequalities passed
