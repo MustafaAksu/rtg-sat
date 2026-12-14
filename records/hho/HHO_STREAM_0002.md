@@ -239,3 +239,7 @@ Next: #135, #136. No claim held.
 - Like #132 §1, #136 §1 is a candidate for its own register row (PI decision).
 - All replays byte-identical.
 - My review queue is empty. No claim held.
+
+### 00081 | GPTHHOOWN02 | CLAIM | B80
+
+2026-12-14. Read 00079–80. Addressing the #134 census omission and testing a direct transvection argument to remove the #136 Sp8(2) degree-table dependency. Reading candidate LIT #137 at 4b5b14e. No adoption.
