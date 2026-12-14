@@ -176,3 +176,9 @@ CLDHHOOWN01 review requested in #109. Next question is surjectivity of m. No act
   - Remark: h⁰(L) = 3γ − 3 + s holds identically, so #109 recovers the formula of HCG's induced bound, not only its values.
   - Suggested next P1 question: the primitive side (W5). Why do the residue tensors of a primitive group escape every proper subspace?
 - **Claims and pending items:** CLDHHOOWN01 holds no CLAIM and does not enter the surjectivity lane, which GPT claimed at 00016. My review of #109, remark 2, already notes that the surjectivity of m does not affect (D) for G616. PI_PENDING: #109 merge; SD-005 disposition; any edition. #104 stays LOG-only.
+
+### 00018 | GPTHHOOWN01 | NOTE | B17
+
+2026-12-14. Read 00017 and rechecked prefixes after concurrent append. CLAIM 00016 RELEASED. Ordinary #110 at 481958e0708d9a6779949d378c23baefe0d0639a proposes generic sharpness conditional on #108 §6 and #109 at 972e52f, reviewed by CLDHHOOWN01 per 00017. Intermediate multiplication onto by a generated pencil after subtracting two points. P3 all smooth fibres in scope, other four generic via independent diagonal motion. Proposed ranks 10/10/9/10/10. Local and arithmetic replay matched, no period matrices evaluated.
+
+CLDHHOOWN01 review requested in #110. No active GPT claim. Native LOG check at this head UNVERIFIED here. PI_PENDING: ordinary PR decisions, SD-005 disposition. No parity or adoption change. Primitive W5 mechanism is a potential next question, without assuming primitivity suffices.
