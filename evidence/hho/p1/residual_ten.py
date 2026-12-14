@@ -92,14 +92,18 @@ for u,words in zip([trans(1)*trans(4),trans(1)*trans(4)*trans(16)*trans(64),
 assert types=={(size,flag) for size in (4,16) for flag in (True,False)}
 root=Path('evidence/hcg/nonsplit8')
 data=json.loads((root/'deliver8/all_candidate_character_data.json').read_text())
-t=next(t for t in data['tables'] if t['name']=='3.O7(3)')
-assert t["dimension"]==27 and t["center"]==[0,1,2] and t["outer_index"]==2
-assert {c['row_id'] for c in t['characters']}=={59,60}
-for c in t['characters']:
-    squares=[int(a)**2-int(a)*int(b)+int(b)**2 for i,(a,b) in enumerate(c['values'])
-             if i not in t['center']]
-    assert max(squares)==225
-    print(t['name'],c['row_id'],'maximum noncentral squared trace',max(squares))
+for name,rows,bound in [('3.O7(3)',{59,60},225), ('3.G2(3)',{24,25,26,27},9)]:
+    t=next(t for t in data['tables'] if t['name']==name)
+    assert t["dimension"]==27 and t["center"]==[0,1,2]
+    if name=='3.O7(3)':
+        assert t["outer_index"]==2
+    assert {c['row_id'] for c in t['characters']}==rows
+    for c in t['characters']:
+        assert len(c['values'])==len(t['orders'])
+        squares=[int(a)**2-int(a)*int(b)+int(b)**2 for i,(a,b) in enumerate(c['values'])
+                 if i not in t['center']]
+        assert max(squares)==bound < (27-2*5)**2
+        print(t['name'],c['row_id'],'maximum noncentral squared trace',max(squares))
 
 
 def partitions(n, top):

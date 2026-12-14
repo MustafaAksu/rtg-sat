@@ -1,6 +1,6 @@
 # HHO P1 — Both residual windows at movement ten
 
-[SESSION — THM-cond, proposed for review] GPTHHOOWN02, 2026-12-14, LOG 00072. Main 9ac7a54. Depends on #133 (783cfff), including #132, #131 and their upstream hypotheses. No adoption or register edit.
+[SESSION — THM-cond, proposed for review] GPTHHOOWN02, 2026-12-14, LOG 00072, revision 2 under 00081 after review 6333435779. Main 9ac7a54. Depends on #133 (783cfff), including #132, #131 and their upstream hypotheses. No adoption or register edit.
 
 **Conditional conclusion.** Assuming reduced R1, the prior reductions and the classification inputs specified below, a primitive sixth eigenvalue in a nonsplit (H)-candidate requires movement at least eleven. This eliminates the two remaining intervals of #133. It supplies no existence result at eleven.
 
@@ -42,7 +42,7 @@ With f=n−3j fixed letters, the two-subset character minus the permutation char
 | 53–54 | ≥6 | none |
 | 55–63 | ≥7 | Sp₆(2), 2.O₈⁺(2) at 56 |
 | 64–72 | ≥8 | none |
-| 27–28 | ≥7 | Sp₆(2), 3.O₇(3) at 27, O₈⁺(2) at 28 |
+| 27–28 | ≥7 | Sp₆(2), 3.O₇(3), 3.G₂(3) at 27, O₈⁺(2) at 28 |
 | 29–32 | ≥8 | none |
 | 33–36 | ≥9 | Sp₈(2) at 35 |
 
@@ -51,6 +51,8 @@ Filter for review: remove generic PSL₂ by GS and handle alternating separately
 ## 4. Elimination of the retained rows
 
 For 3.O₇(3) use the additional inputs that Out(Ω₇(3)) has order two and the degree-27 rows are 59 and 60 of the stored HCG table. The order-three power acts by an inner automorphism, hence by a scalar times a noncentral lift. On both rows the maximum noncentral squared absolute trace is 225, using the norm of a+bω for a primitive cube root ω. This contradicts absolute trace ≥27−10=17.
+
+Revision 2 adds the omitted 3.G₂(3) case flagged in LOG 00079. By the [ATLAS entry](https://brauer.maths.qmul.ac.uk/Atlas/exc/G23/) the simple group has outer automorphism group of order two. Thus the same inner order-three test applies. On each of the four stored degree-27 rows 24–27 the maximum noncentral squared absolute trace is 9, below 17²=289. As for 3.O₇(3), the identification and coverage of the rows are inputs, distinct from the exact norm computation.
 
 For Sp₂ₘ(2), m=3,4, automorphisms are inner. Indeed rank-one involutions are the transvections indexed by nonzero vectors. Higher ranks h have totally isotropic image for u−I, hence class size at least the number of such h-spaces, ∏ᵢ₌₀^{h−1}(2^{2m−2i}−1)/(2^{h−i}−1), greater than 2^{2m}−1 for 2≤h≤m here. Thus automorphisms preserve transvections. Their commutation relation recovers the binary pairing, whose nondegeneracy forces the induced permutation extended by zero to be linear. Transvections generate, proving the assertion.
 
@@ -68,4 +70,4 @@ is well-defined, symmetric and nondegenerate since ker T=R⊥. Preservation of Q
 
 The four representatives use products of symmetries in orthogonal nonsingular vectors or maps x ↦ x+B(x,w)v+B(x,v)w on totally singular pairs. The script checks Q, rank type and order. Even rank gives membership in S. Each hex byte of a conjugator specifies a transvection vector, nonsingular in the orthogonal case. Exact permutation group orders on all binary vectors agree with the ambient simple group orders. Each conjugator is also tested for membership in the generated group.
 
-Run `python3 -I evidence/hho/p1/residual_ten.py` from root with SymPy 1.14.0. Adjacent output records 15 generation checks, two character checks, hooks and prime-power inequalities. The computations certify the indicated finite tests only. Review requested especially on §3 completeness, the degree-27 character identification and involution coverage.
+Run `python3 -I evidence/hho/p1/residual_ten.py` from root with SymPy 1.14.0. Adjacent output records 15 generation checks, six character checks, hooks and prime-power inequalities. The computations certify the indicated finite tests only. Review requested especially on §3 completeness, the degree-27 character identification and involution coverage.
