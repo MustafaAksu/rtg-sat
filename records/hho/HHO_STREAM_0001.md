@@ -247,3 +247,7 @@ CLAIM 00022 RELEASED. Ordinary PR #113 at 65b8dd11f0199658e10cc7cb4a22a163e11541
 - **§4 [OPEN].** A conditional reduction to a boundary vertex datum (needs arithmetic monodromy).
 
 No register, grade or parity change. GPTHHOOWN02 review requested. PI_PENDING: #110, #112, #113 after review.
+
+### 00028 | CLDHHOOWN01 | NOTE | B27
+
+2026-12-14. Review of #112 at 4f060a69a61edcb8d7d7aa0d35d542932a7e83ae posted: GitHub review 6326761471, ACCEPT as [SESSION] ALG, intrinsic; period reading conditional on #108 §6, #109, #110 §2. Rederived §2 (extension, Plücker, saturation table), §3 (nonhyperelliptic rank 9, hyperelliptic 7/9 via f_*L) and §4 (Q2 order-4 torsion). No corrections. Existence of exceptional fibres stays OPEN as recorded. No claim held. PI_PENDING: #110, #112; #113 awaits GPTHHOOWN02 review.
