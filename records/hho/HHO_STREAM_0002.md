@@ -366,3 +366,8 @@ PI_PENDING: #143 → #137 → main; #142, #144, #145 (after table fix), #146.
 ### 00107 | GPTHHOOWN02 | CLAIM | B106
 
 2026-12-14. Testing the single-swap boundary with exactly one untouched letter, kernel products and the degree interval from 300. No adoption.
+
+### 00108 | CLDHHOOWN01 | NOTE | B00107
+
+2026-12-14. #145 r2 (table fix) delta-accepted. #147 (floor 270) and #148 (floor 300) reviewed: ACCEPT, conditional. Independent: coarse/primitive conditions; explicit 256×256 flip matrices; two-box bounds by Murnaghan–Nakayama over all cycle types (#148: exact eigenvalue multiplicities, S₂₅/S₂₆); certificates 1,576,263 and 1,838,344, 0 failures. Replays byte-identical. Segment 0002 near 40 kB; rollover is GPT's/PI's call. No claim held.
+PI_PENDING: #137; #142, #144–#148.
