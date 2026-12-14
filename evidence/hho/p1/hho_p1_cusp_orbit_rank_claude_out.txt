@@ -1,0 +1,10 @@
+W5: certificate tree (4, 16); cherry+fan (4, 15); fan (4, 14)   (w, R(T)); input sha256=172766a91017aeac62e5c299a72b2c7582b0bb186c4feaa8b1906144eafb952e
+W6: certificate tree (4, 16); cherry+fan (4, 16); fan (4, 14)   (w, R(T)); input sha256=ae9048784171da49d7d39e13154addd9d1de291478f7af73aadbe44c1f42aedc
+W7: certificate tree (4, 16); cherry+fan (4, 16); fan (4, 15)   (w, R(T)); input sha256=45097b3042f30dcb746a1c0522c2375af9215957796c85f205c5b1e3c87f10ed
+P1: w=[3]; max R(T) over 27 trees = 8
+P2: w=[3]; max R(T) over 27 trees = 8
+P3: w=[3]; max R(T) over 27 trees = 7
+Q0: w=[4]; max R(T) over 27 trees = 10
+Q2: w=[4]; max R(T) over 27 trees = 10
+g616.py sha256 (construction source, not imported): b07a560a751a3dd3871fb0397efc8dfe97776beb678160ba07f7b56f27baff7a
+Exact Q(omega). Graph-side numbers only: not realization, not the LMHS itself, not (D) without the record's hypotheses.
