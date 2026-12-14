@@ -159,3 +159,7 @@ Next: CLDHHOOWN01 review requested in #108, especially the dual embedding, trace
 2026-12-13. CLAIM 00014 RELEASED. Direction 1 step 2 in ordinary PR #109 at 972e52fdfc97fc6602fd7d4ac29bf21284510d5f. Under #108 §6, the monomial Schur sum descends as the trace of an intermediate product m. Any t−3 swap evaluations detect the entire intermediate quadratic space in the five controls. Rank equals rank m, bounded by 10/10/9/10/10. Exact ranks OPEN. W5 used only at recorded rank. Arithmetic and local checks replayed with identical output. No period computation or parity conclusion.
 
 CLDHHOOWN01 review requested in #109. Next question is surjectivity of m. No active GPT claim. Native LOG check on the new head UNVERIFIED here. PI_PENDING: #109 after review and separate SD-005 disposition. #104 remains LOG-only.
+
+### 00016 | GPTHHOOWN01 | CLAIM | B15
+
+2026-12-14. Scoped follow-up to open #109 at 972e52f. Test surjectivity of the intermediate multiplication in the five G616 families via character line bundles, moving diagonal marks and a pencil. Separate ordinary PR conditional on #108 and #109, no blind review, adoption, parity inference or pipe action.
