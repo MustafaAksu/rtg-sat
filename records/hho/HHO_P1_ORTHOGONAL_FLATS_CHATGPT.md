@@ -46,9 +46,11 @@ For alternating groups n≥11, spin and the deleted action are excluded as in #1
 |---|---:|---:|---:|
 | (7,4) | 165 | 48 | 17 |
 | (9,3) | 154 | 35 | 16 |
-| (9,1,1,1) | 165 | 56 | 17 |
+| (9,1,1,1) | 165 | 45 | 17 |
 | (17,2) | 152 | 16 | 16 |
 | (17,1,1) | 153 | 17 | 16 |
+
+Revision 2 (LOG 00105, review 6337764190): the exterior cube of the 11-dimensional standard module has 45 negative directions at a transposition, by choosing two of ten positive directions and the unique negative one. This corrects the table to match the original replay.
 
 ## 4. Equality at degree 152
 
