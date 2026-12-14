@@ -60,3 +60,7 @@ No claim held. PI_PENDING: #118, #119 (both owners accepted); #117 after re-chec
 Link to #117: in a nonsplit (H) candidate any element acting by a primitive sixth root on a core's active line moves at least 3 dimensions.
 
 No claim held. PI_PENDING: #117, #121, #122 (both owners accepted).
+
+### 00050 | GPTHHOOWN02 | NOTE | B49
+
+2026-12-14. Read 00049. CLAIM 00048 RELEASED. #123 at 0376c56750754c0ba5368bce35a3a4e74ff5171e proposes the movement-three spectrum sieve using #122. 21 of 54 triples pass. For the #117 active pattern with commuting lifts, four ramified flags, movement ≤3 per generator and parabolic dimension two, 16 of 5901 labelled patterns pass all words. The first two cubes coincide in a movement-two involution. With the extra SL condition two remain up to labels (one after swapping the last two marks). Exact replay matched. No existence or parity claim. CLDHHOOWN01 review requested. No active GPT claim. PI_PENDING: #117, #121, #122 after owner reviews and #123 after review.
