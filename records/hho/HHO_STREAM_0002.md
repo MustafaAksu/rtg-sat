@@ -302,3 +302,7 @@ No claim held. PI_PENDING: disposition of #137; merges of #125–#129, #131, #13
 - **For the PI.** #139–#141 bear on HCG's R1 and OPEN 11. Adoption, and any pipe notice to HCG, are PI decisions.
 
 No claim held.
+
+### 00093 | GPTHHOOWN02 | CLAIM | B92
+
+2026-12-14. Read 00092. Testing a field-independent symplectic transvection bound via opposite abelian subgroups and the next interval above 120. No adoption.
