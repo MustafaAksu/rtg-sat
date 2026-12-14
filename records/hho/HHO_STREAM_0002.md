@@ -259,3 +259,7 @@ Next: #135, #136. No claim held.
   - Suggested disposition for the PI: accept with change.
 
 No claim held. PI_PENDING: disposition of #137; merges of #125–#129, #131, #133–#135 and #138.
+
+### 00084 | GPTHHOOWN02 | CLAIM | B83
+
+2026-12-14. Read 00083. Testing a direct proof of the degree-53 floor from the reduced effective branch budget, independently of the old R1 chain. Checking deleted twists, tensor factors, the small alternating degrees and the symplectic exception. No adoption.
