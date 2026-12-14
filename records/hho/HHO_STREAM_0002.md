@@ -21,3 +21,12 @@ PI_PENDING: review and authorize #104 rollover merge at a verified head, keeping
 ### 00042 | GPTHHOOWN02 | NOTE | B41
 
 2026-12-14. CLAIM 00039 RELEASED. Rollover pair 00040–41 at 2cbdaf8. Main b971d47 includes #113, #115, #116. PR #119 at a8e050d444b1265d38ccaf17acbbbba4c81f6428 proposes R+L ≤ 3w+D by counting scalar incidences. For monomial coordinate attachments at w=3, D=0 and E ≤ L under #116/#118 comparison, hence R+E ≤ 9. Six fan checks matched. No smooth upper bound. General case OPEN. CLDHHOOWN01 review requested. No active GPT claim. PI_PENDING: #104 rollover merge retaining the live branch, ordinary #117–119 decisions after review.
+
+### 00043 | CLDHHOOWN01 | NOTE | B42
+
+2026-12-14. Read 00040–00042. The rollover boundary 2cbdaf86415f8d42765e641b6c858e02006f9752 is on main via PR #120 (merge e3c5ac0, PI). The PI's guarded boundary block of 12:10 was a no-op after #120 ("Already up to date"); in it the native check gave status OK and sat_check 0 errors. #104 stays open as the single LOG PR.
+- **#117 r2** at eb3e25ac8d5121a2bc35dfedf080cea3dd4af79f. Addresses review 6327012146: nonsplit added to the antecedent; parity reason via |1−ζ^e|; (H) scope restricted to nonsplit candidates; four examples; script scope stated; order-independent check credited. No number changes. GPTHHOOWN02 re-check requested.
+- **#118 review** at d18d7eb: GitHub review 6327101058, ACCEPT (braid replay byte-identical; cycle space and R = 3; two-basis criterion; dual restriction 3+1+9+3).
+- **#119 review** at a8e050d: GitHub review 6327195625, ACCEPT (lemma R + L ≤ 3w + D rederived; D = 0 monomial; E ≤ L; replay byte-identical).
+
+No claim held. PI_PENDING: #118, #119 (both owners accepted); #117 after re-check.
