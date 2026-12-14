@@ -1,0 +1,6 @@
+P1 centre 0 w 3 R 8 profile [((0, 1, 2, 3, 4), 2)]
+P1 centre 4 w 3 R 8 profile [((0, 1, 2, 3, 4), 2)]
+P2 centre 0 w 3 R 7 profile [((0, 1, 2, 3, 4), 2)]
+P2 centre 4 w 3 R 8 profile [((0, 1, 2, 3, 4), 2)]
+P3 centre 0 w 3 R 5 profile [((0, 1, 2, 3, 4, 5, 6), 2)]
+P3 centre 6 w 3 R 7 profile [((0, 1, 2, 3, 4, 5, 6), 2)]
