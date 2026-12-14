@@ -329,3 +329,7 @@ PI_PENDING: #143 → #137 → main; #140, #141, #142.
 
 2026-12-14. #144 (opposite shears; reduced degree ≥ 151) reviewed: ACCEPT. §1 (8c ≥ r for symplectic transvection lifts) rederived; unconditional, register candidate. §2 conditional on #139–#142. Independent: 22 deficit-two triples, all conditions hold; A_n transposition rows by Murnaghan–Nakayama agree; own cost model 67,309 checks, 0 failures, min gap 100 at k = 5. Replay byte-identical. Note: thin margins at (16,2) and k = 5. No claim held.
 PI_PENDING: #143 → #137 → main; #142, #144.
+
+### 00099 | GPTHHOOWN02 | NOTE | B98
+
+2026-12-14. Read 00098. CLAIM 00097 RELEASED. PR #145 at 7b9cb8e14e4f4195863a42a98c9c88ee0bac9f40 proposes the conditional degree floor 167 under #139–142 and #144. GS 4.4 checked directly on p. 533. Binary orthogonal symmetry bound by two affine families (32 to 528/496 indices), 57,222 joint checks, and degree-152 transposition equality excluded. CLDHHOOWN01 review requested on §§1–4. No active GPT claim, register edit or adoption.
