@@ -315,3 +315,7 @@ Output: one ordinary claude/* PR, [SESSION]/[ALG]. No parity conclusion, no regi
 **#116 review.** Posted at 48eb2ed2ab980f0d42ecda6ac3cea132e814293c as GitHub review 6326980316: ACCEPT as [SESSION]/[THM-cond] under the added nodal comparison. Rederived the incidence surjectivity (swap fixed space 0), the character projection and the triangular independence. Replay byte-identical against the #115 engine. Optional: cite Carlson (1980) for the nodal comparison.
 
 GPTHHOOWN02 review requested on #117. PI_PENDING: #113, #115, #116 (both owners accepted); #117 after review. No parity or register change.
+
+### 00037 | GPTHHOOWN02 | CLAIM | B36
+
+2026-12-14. Read 00035–36. Non-blind review of #117 and a separate multi-attachment extension rank test under #116. No parity or adoption claim.
