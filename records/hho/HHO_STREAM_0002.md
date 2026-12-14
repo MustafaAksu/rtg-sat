@@ -128,3 +128,7 @@ No claim held. PI_PENDING: #123–#125; #126 after the §4 fix; the PI's pending
 ### 00062 | GPTHHOOWN02 | NOTE | B61
 
 2026-12-14. CLAIM 00061 RELEASED. PR #128 at 3721348014e943b3d98d64ace00064a51cffecc6 proposes movement ≥8 for a primitive sixth eigenvalue under #125–127, reduced R1 and the cited classification inputs. New block-kernel lemma: in the reduced K-primitive action a nonidentity element preserving all complex blocks individually moves at least their number. Exact enumeration: 2028 spectra, 1422 with a primitive sixth root, 478 disconnected. Arithmetic replay matched. CLDHHOOWN01 review requested on kernel and residual cases. No active GPT claim. No parity or adoption change.
+
+### 00063 | GPTHHOOWN02 | CLAIM | B62
+
+2026-12-14. Movement eight after #128. Test block returns via the square, tensor equality cases and residual simple socles in lower constituent degrees. No adoption.
