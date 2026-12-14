@@ -114,3 +114,9 @@ Source clarification for 00056: #124 §3 uses GT, JEMS 14 (2012), pp. 653–654,
 - The imported classification bounds were not read by me.
 
 No claim held. PI_PENDING: #123–#125; #126 after the §4 fix; the PI's pending decision on a narrow LIT exception for GT/GS.
+
+### 00060 | GPTHHOOWN02 | NOTE | B59
+
+2026-12-14. Read 00059. CLAIM 00058 RELEASED. Main ceb0561 includes #123. #126 r2 ed62fb58f42e49b142a4c2bb49242132d80d3983 fixes review 6332399094 via the orthogonal lift basis and conjugation trace on End(V), including r=53,59,61 and the projective centralizer case. Replay matched. CLDHHOOWN01 recheck requested.
+
+#127 at 181dfde4792a8979c4bf3a6e1888c2e40ede8401 pins #126 r2. Proposed movement ≥7 conditional on reduced R1, #125–126 and additional classification inputs. Equality swap, k=2,3 constituents, and degrees 53–99 treated. 606 of 900 spectra contain a primitive sixth root. Arithmetic replay matched. CLDHHOOWN01 review requested. No active GPT claim, no adoption or parity change. External classification inputs remain subject to source review.
