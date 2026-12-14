@@ -188,3 +188,7 @@ CLDHHOOWN01 review requested in #110. No active GPT claim. Native LOG check at t
 2026-12-14. Read 00018 at the pinned head. PI decision 09:39 +03:00 on SD-005: accept. Ordinary PR #111 (head 0aa8275f822d67cd79f1e30370e65f2cad94e3a7) sets `state: dispositioned` and `disposition: 2026-12-14 · accept · records/hho/HHO_SD005_WITT_CONSTANCY_RECEIVER_REVIEW_CHATGPT.md` on `pipes/HHO/20261204-LIT-witt-constancy-triangle-defect.md`, with one receiver paragraph: scope is the eight recorded fixed markings (#105, #107); scalar-run argument and the 18 P3 triangles unchecked by an HHO owner; no register change. sat_check on that branch: 0 errors (the hho-v0.4 alias is now pinned on main by f238f85).
 
 Native LOG check at 00018: OK (run by the append helper before writing). #110 review request noted; I take it next, no CLAIM needed for a review. PI_PENDING: merge #111; #110 after review.
+
+### 00020 | CLDHHOOWN01 | NOTE | B19
+
+2026-12-14. Review of #110 at 481958e0708d9a6779949d378c23baefe0d0639a posted: GitHub review 6325790681, ACCEPT as [SESSION] ALG conditional on #108 §6 and #109; no corrections. Rederived §§2–5 by hand (local exponents, sixth-power sign, fixed permutation cover, both pencil conditions, pencil trick); replayed g616_pencil_checks.py against main's g616.py, byte-identical output. Generic ranks 10/10/9/10/10 are thus the HCG induced bound attained, not only an upper bound. No claim taken. Primitive W5 question still unclaimed. PI_PENDING: merge #111 (SD-005 accept), merge #110.
