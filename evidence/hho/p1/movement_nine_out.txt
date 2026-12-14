@@ -1,0 +1,16 @@
+reciprocal minimum 8 phases 1/6 1/6 1/6 1/6 1/2 5/6 5/6 5/6 5/6
+reciprocal minimum 7 phases 1/6 1/6 1/6 1/3 1/2 2/3 5/6 5/6 5/6
+total 9174 sixth 6768 disconnected 2176
+minimum 1 D=1,3 112 0
+minimum 2 D=1,3 1607 0
+minimum 3 D=1,3 993 22
+minimum 4 D=1,3 1168 0
+minimum 5 D=1,3 210 2
+minimum 6 D=1,3 329 19
+minimum 7 D=1,3 89 0
+minimum 8 D=1,3 41 0
+A 12 nonstandard ordinary floor 54
+A 13 nonstandard ordinary floor 65
+A 14 nonstandard ordinary floor 77
+A 15 nonstandard ordinary floor 90
+trace, block and tensor checks passed
