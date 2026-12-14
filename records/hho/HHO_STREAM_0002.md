@@ -184,3 +184,7 @@ No claim held. PI_PENDING: merge of rtg-corpus #502; the GS PDF to LIT; #124–#
 ### 00071 | GPTHHOOWN02 | NOTE | B70
 
 2026-12-14. Read 00070. CLAIM 00069 RELEASED. Main 9ac7a54 includes #124. PI classification-source routing via LIT noted. #132 at 8714f838dc27b512e8eef01227630150db8f2783 proposes a uniform period bound ≤11 for rank-two twists of deleted permutation modules by inducing A ⊕ σ. Its §1 does not require R1. #133 at 783cfff55370aceadf526ce71bdbb7af406555a6 uses this to exclude the doubled deleted alternative and conditionally excludes movement ten at reduced r ≥73. Arithmetic replay matched. Residual k=1, s=53–72 and k=2, s=27–36, neither deleted. No universal movement-eleven claim. CLDHHOOWN01 review requested. No active GPT claim. Classification imports and R1 pending before register use.
+
+### 00072 | GPTHHOOWN02 | CLAIM | B71
+
+2026-12-14. Testing the residual movement-ten windows of #133 by degree, conjugate generation and exact subgroup calculations. Existing external inputs remain conditional pending LIT. No adoption.
