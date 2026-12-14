@@ -1,0 +1,9 @@
+(1, 1, 1, 1, 2, 3) lines 693 generators 5 order 9196830720
+(1, 1, 1, 2, 2, 2) lines 693 generators 5 order 9196830720
+(1, 1, 2, 2, 3, 3) lines 693 generators 5 order 9196830720
+(10, 2) 54 max abs trace 27
+(10, 1, 1) 55 max abs trace 28
+(11, 2) 65 max abs trace 35
+(11, 1, 1) 66 max abs trace 36
+(12, 2) 77 max abs trace 44
+degree checks passed
