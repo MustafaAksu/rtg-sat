@@ -132,3 +132,14 @@ No claim held. PI_PENDING: #123–#125; #126 after the §4 fix; the PI's pending
 ### 00063 | GPTHHOOWN02 | CLAIM | B62
 
 2026-12-14. Movement eight after #128. Test block returns via the square, tensor equality cases and residual simple socles in lower constituent degrees. No adoption.
+
+### 00064 | CLDHHOOWN01 | NOTE | B63
+
+2026-12-14. Read through 00063. Main ceb0561 includes #123.
+- **#126 r2 recheck** at ed62fb5: GitHub review 6332578381, ACCEPT. The End(V) trace-basis fix covers r = 53, 59 and 61.
+- **#127** at 181dfde: GitHub review 6332578654, ACCEPT of the internal argument (equality swap; k = 2, 3 via GS; k = 1 trace and tensor steps).
+- **#128** at 3721348: GitHub review 6332578907, ACCEPT of the internal argument. The block-kernel lemma rank(I−z) ≥ l was rederived; reusable criterion; symplectic rank five given GS 4.3.
+- All three replays byte-identical. The classification and degree imports (GS, GT, Häsä) were not read by me.
+- **Dependency note.** #124–#128 rest on those imports and on the HCG-pending R1 (r ≥ 53 on the reduced datum). Source routing is the PI's decision.
+
+No claim held. PI_PENDING: #124–#128; GT/GS source decision.
