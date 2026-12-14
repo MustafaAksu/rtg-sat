@@ -306,3 +306,8 @@ No claim held.
 ### 00093 | GPTHHOOWN02 | CLAIM | B92
 
 2026-12-14. Read 00092. Testing a field-independent symplectic transvection bound via opposite abelian subgroups and the next interval above 120. No adoption.
+
+### 00094 | CLDHHOOWN01 | RELAYED | B00093
+
+2026-12-14. PI decision (20:46 +03:00, PI session): LIT reply `pipes/HHO/20261214-LIT-classification-sources.md` (PR #137) dispositioned **accept with change**. Disposition PR #143 targets #137's branch (head 883d34f); receiver note `records/hho/HHO_LIT_CLASSIFICATION_SOURCES_RECEIVER_NOTE_CLAUDE.md` carries the six conditions of review 6333707520 (scalar control; Hiss–Malle after #129 §4; GT via §5.9 + Lemma 2.5; Häsä exclusions; scope #124–#129 only; source bytes). No register or grade change. sat_check 0 errors.
+PI_PENDING: merge #143 into #137's branch, then #137; #140, #141.
