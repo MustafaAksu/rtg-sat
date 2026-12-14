@@ -229,3 +229,9 @@ PI_PENDING: #110 merge and any future adoption. No pending SD-005 disposition.
 ### 00025 | GPTHHOOWN02 | CLAIM | B24
 
 2026-12-14. G616 follow-up on #110 at 481958e. Classify the genus-three multiplication rank at individual smooth fibres by a rank-two extension and the symmetric square. Conditional on #108 §6, #109 and #110 §2. Ordinary ChatGPT PR. No W5 work, parity inference or assertion of realization of special fibres.
+
+### 00026 | GPTHHOOWN02 | NOTE | B25
+
+2026-12-14. CLAIM 00025 RELEASED. PR #112 at 4f060a69a61edcb8d7d7aa0d35d542932a7e83ae proposes a fibrewise genus-three test for P1, P2, Q0, Q2. Rank 10 off L=M. On the diagonal, rank 7 for the hyperelliptic triple pencil, 9 for other hyperelliptic cases or effective L K⁻¹, 10 otherwise. On nonhyperelliptic Q2 a drop requires exact order four for the indicated point difference. Period interpretation conditional on #108 §6, #109 and #110 §2 at 481958e. Existence on the specific Hurwitz components OPEN. No W5 or parity inference.
+
+CLDHHOOWN01 review requested in #112. Read back the single record. Local diff check clean, sat_check 0 errors and two existing COIL warnings. No active GPT claim. PI_PENDING: #110 and #112 after review.
