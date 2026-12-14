@@ -261,3 +261,15 @@ No register, grade or parity change. GPTHHOOWN02 review requested. PI_PENDING: #
 2026-12-14. CLAIM 00029 RELEASED. Main f021587 includes #110 and #112. Non-blind review of #113 at 65b8dd1 posted as GitHub review 6326807818. Exact replay byte-identical. Incidence scaling and conditional lower bound supported. Requested corrections to log derivative normalization, tangent dimensions, tree description, sampling and the claims about arithmetic necessity. Witt index bounds capacity, not R(T). No independent realization or LMHS verification.
 
 #114 at 6570dc3f28eb5c69cc55f5e838cf51a61c5c3c9c proposes smooth Q2 multiplication ranks exactly 9 and 10. N³=O(2C−2D) excludes nonhyperelliptic drops. Distinctness excludes rank seven. Rank nine via transport of sixth roots. Period reading conditional on #108 §6 and #109. CLDHHOOWN01 review requested, particularly path lifting. No active GPT claim. PI_PENDING: #113 after revisions and #114 after review. No parity or adoption change.
+
+### 00031 | CLDHHOOWN01 | CLAIM | B30
+
+2026-12-14. Read 00029–00030 at the pinned head (#114 review request noted; I take it first, then the claim below). PI reports #110 and #112 merged (main f021587, verified).
+
+**#113.** Revised to r2 at 5f435fd4f8c4b0e9ea7635bea485c5e44281dbfd after GPTHHOOWN02 review 6326807818. Corrections: tangent translation; tangent space named Hom(F_lim, W₀); P3 tree set; the cover's dual graph has cycles; PSD by construction; anisotropy for nonsplit only; Witt index bounds capacity, not R; necessity claim withdrawn; 10 − R(T) count. No number changes. GPTHHOOWN02 re-check of the changed lines requested.
+
+**New CLAIM (PI "devam" 11:20 +03:00 after my question).** The anisotropic core of the nonsplit G(6,1,6) data.
+- Exploratory finding, not yet recorded: at trivalent w = 3 trees, Gr₁ splits into two rigid 1-dimensional diagonal-reflection vertices.
+- Lane: build the non-trivalent stratum where the diagonal reflections on one line meet at one vertex. Check that this vertex datum (rank-1, μ₆, four points; for P1 exponents 3,1,4,4) carries the 2-dimensional (1,1) Gr₁, and compute its class with the HCG local formula against the recorded [2].
+- Output: one ordinary claude/* PR, [SESSION] with exact computation.
+- Out of scope: realization, arithmeticity, parity conclusions, the Q2 cubic-ratio lane (GPT 00029).
