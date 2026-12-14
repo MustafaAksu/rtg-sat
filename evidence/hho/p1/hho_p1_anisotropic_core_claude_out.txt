@@ -1,0 +1,13 @@
+P1: core face (0, 1, 2, 3, 4), rest fanned from 0: w=3, R=8; faces with nonzero parabolic dim: [((0, 1, 2, 3, 4), 2)]
+    core datum (first 4 entries): dim 2, local value -216, class [-2]; line exponents (exponents, sum/6 - 1, N-1-sum/6): {0: ([3, 1, 4, 4], Fraction(1, 1), Fraction(1, 1))}
+    whole datum: dim 8, local value 927712935936, class [2]; check class(core) = class(whole) x [-1]^((dim whole - dim core)/2): True
+P2: core face (0, 1, 2, 3, 4), rest fanned from 0: w=3, R=7; faces with nonzero parabolic dim: [((0, 1, 2, 3, 4), 2)]
+    core datum (first 4 entries): dim 2, local value -216, class [-2]; line exponents (exponents, sum/6 - 1, N-1-sum/6): {3: ([3, 2, 2, 5], Fraction(1, 1), Fraction(1, 1))}
+    whole datum: dim 8, local value 927712935936, class [2]; check class(core) = class(whole) x [-1]^((dim whole - dim core)/2): True
+P3: core face (0, 1, 2, 3, 4, 5, 6), rest fanned from 0: w=3, R=5; faces with nonzero parabolic dim: [((0, 1, 2, 3, 4, 5, 6), 2)]
+    core datum (first 6 entries): dim 2, local value -13824, class [-2]; line exponents (exponents, sum/6 - 1, N-1-sum/6): {0: ([3, 1, 4, 4], Fraction(1, 1), Fraction(1, 1)), 1: ([3, 3], Fraction(0, 1), Fraction(0, 1))}
+    whole datum: dim 8, local value 3710851743744, class [2]; check class(core) = class(whole) x [-1]^((dim whole - dim core)/2): True
+Q0: whole datum dim 8, class [1]; diagonal line exponents {0: ([1, 5], Fraction(0, 1), Fraction(0, 1)), 2: ([1, 5], Fraction(0, 1), Fraction(0, 1))}
+Q2: whole datum dim 8, class [1]; diagonal line exponents {0: ([3, 3], Fraction(0, 1), Fraction(0, 1)), 4: ([1, 5], Fraction(0, 1), Fraction(0, 1))}
+g616.py sha256 (construction source, not imported): b07a560a751a3dd3871fb0397efc8dfe97776beb678160ba07f7b56f27baff7a
+Exact Q(omega). Graph-side and local-formula numbers only: not realization, not the LMHS itself.
