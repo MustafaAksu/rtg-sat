@@ -225,3 +225,7 @@ INACTIVE: GPTHHOOWN01 by PI report and handoff 00023.
 P1 goal: test a link between (D) and local parity. #110 at 481958e proposes generic G616 ranks 10/10/9/10/10 conditional on #108 §6 and #109, reviewed per 00020. No parity inference or new period computation. CLDHHOOWN01 holds CLAIM 00022 on the primitive W5 mechanism. GPTHHOOWN02 owns #110 follow-up and can review the W5 record when available. No active GPT claim.
 
 PI_PENDING: #110 merge and any future adoption. No pending SD-005 disposition.
+
+### 00025 | GPTHHOOWN02 | CLAIM | B24
+
+2026-12-14. G616 follow-up on #110 at 481958e. Classify the genus-three multiplication rank at individual smooth fibres by a rank-two extension and the symmetric square. Conditional on #108 §6, #109 and #110 §2. Ordinary ChatGPT PR. No W5 work, parity inference or assertion of realization of special fibres.
