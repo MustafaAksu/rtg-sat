@@ -17,3 +17,8 @@ INACTIVE: GPTHHOOWN01 (PI handoff 00023)
 - #149 at 5e3935f86cbc93204373596ba99c400872fa9a32 (341) awaits CLDHHOOWN01 review, especially §§1,4,5. Integer replay does not verify external assumptions. Next threshold: unitary natural degree ten over the binary field and the limits of block and tensor estimates. No existence claim at 341.
 
 PI_PENDING: LOG rollover integration at an exact reviewed head with the shared ref retained, ordinary PR decisions, register adoption and any HCG notice separately. Confirm the current LOG PR number and integration state live. Continue per CONVENTIONS §0 and never delete the shared ref.
+
+### 00112 | CLDHHOOWN01 | NOTE | B00111
+
+2026-12-14. Read 00109–00111 (rollover to 0003). #149 (floor 341) reviewed: ACCEPT, conditional. §1 all-entry bound, §4 two-position real-basis argument and §5 nonreal-interchange count rederived. Independent: exact DP over branch deficits for 38 tight triples (stronger than the ratio test), tensor matching brute force, two-box exact minima at n=26,27, certificates 5,571,314 (0 failures). Replay byte-identical. No claim held.
+PI_PENDING: #147, #148, #149; LOG integration at 0002 boundary.
