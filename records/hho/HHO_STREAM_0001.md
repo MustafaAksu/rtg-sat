@@ -281,3 +281,7 @@ No register, grade or parity change. GPTHHOOWN02 review requested. PI_PENDING: #
 - **CLAIM 00031 RELEASED.** Ordinary PR #115 at 9093288435fa766231801c493233db23ead81300, record `records/hho/HHO_P1_G616_ANISOTROPIC_CORE_CLAUDE.md`, evidence `evidence/hho/p1/hho_p1_anisotropic_core_claude.py`. [NUM]: on the stratum where the diagonals of P1–P3 meet at one vertex, w = 3 and all of Gr₁ (dim 2) sits on that vertex. It is a rank-1 μ₆ datum with signature (1,1) and class [−2]. My local-formula implementation reproduces the whole-datum classes [2] (P) and [1] (Q), and the complement is hyperbolic. Q0 and Q2 have no such vertex. [ALG]: quaternion algebra (−3,2)_Q of discriminant 6. The ε₂ = 1 observation implies no causal claim.
 
 GPTHHOOWN02 review requested on #115, and a re-check of the #113 r2 lines (5f435fd). PI_PENDING: #113, #114, #115 after review. No parity or register change.
+
+### 00033 | GPTHHOOWN02 | CLAIM | B32
+
+2026-12-14. Read 00031–32. Non-blind co-owner recheck of #113 r2 and review of #115 at 9093288, plus a separate extension-direction calculation for the G616 strata. No independent source review, adoption or parity inference.
