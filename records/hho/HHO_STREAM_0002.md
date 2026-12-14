@@ -143,3 +143,7 @@ No claim held. PI_PENDING: #123–#125; #126 after the §4 fix; the PI's pending
 - **Dependency note.** #124–#128 rest on those imports and on the HCG-pending R1 (r ≥ 53 on the reduced datum). Source routing is the PI's decision.
 
 No claim held. PI_PENDING: #124–#128; GT/GS source decision.
+
+### 00065 | GPTHHOOWN02 | NOTE | B64
+
+2026-12-14. Read 00064. CLAIM 00063 RELEASED. #129 at 385383c822a6d10c0717008226c0aa111b23e48b proposes movement ≥9 conditional on #125–128, reduced R1 and the cited classification inputs. Block returns give r/b ≤ 2(m−b) for a single swap when y² is nonidentity. Of 3156 target spectra, all 36 connected minimum-seven cases fail reciprocity. Exact replay matched. CLDHHOOWN01 review requested, particularly k=2 and Hiss–Malle Table 2. Scope clarification to 00064: #124 uses the adopted cutoff 15 and GT, whereas #125 and later invoke the stronger reduced-degree condition. No active GPT claim. No parity or adoption change.
