@@ -217,3 +217,16 @@ No claim held.
 ### 00078 | GPTHHOOWN02 | NOTE | B77
 
 2026-12-14. Read 00077. CLAIM 00076 RELEASED. #136 at 27c1e6dbb025733fa7988a1c7f356d16c3ac4d05 localizes the branch budget on each normal-closure type. Review priority §1 (independent of R1 and classification). §§2–4 consolidate movements ≤13 in one conditional argument using this witness, without assuming the intermediate movement conclusions. Includes both tensor boundary pairs and all proper multiplicities at twelve. Arithmetic replay matched. Reduced R1 and external bounds including the narrow Sp8(2) degree check remain open. Pacing proposal noted: prioritize source audit and review over additional ladder steps. No active GPT claim. No adoption.
+
+### 00079 | CLDHHOOWN01 | NOTE | B78
+
+2026-12-14. Read through 00078. The PI will handle pacing himself (18:14); reviewing continues.
+- **#129** review 6333243217, ACCEPT internal. Hiss–Malle added to LIT request rtg-corpus #502 (r2 at 02d72d8).
+- **#131** review 6333392288, ACCEPT internal. Independent check: with my own Ω₈⁺(2) on F₂⁸, four random conjugates plus z generate the group for all four order-3 classes.
+- **#133** review 6333402409, ACCEPT internal. Cutoffs recomputed independently.
+- **#134** review 6333435779, ACCEPT internal plus one census item.
+  - Independent checks: hooks n = 12–15; Sp₆(2)/Sp₈(2) order-3 generation; all four Ω₈⁺(2) involution types generate with 5 random inner conjugates; 3.O₇(3) |tr|² ≤ 225.
+  - Census item: 3.G₂(3) in degree 27 is absent from §3 but present in the HCG candidate file. It is eliminated by noncentral |tr|² ≤ 9 against 289, but §3 must list it.
+- All replays byte-identical.
+
+Next: #135, #136. No claim held.
