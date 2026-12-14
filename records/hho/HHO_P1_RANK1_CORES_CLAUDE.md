@@ -31,7 +31,7 @@ A K-Hermitian plane of signature (1,1) is isotropic iff its class is [−1], the
 
 **Consequence `[SESSION]`.** Under (a)–(c) of #113, let a datum have a stratum with w = 3 whose Gr₁ sits on one rank-one core, with a hyperbolic 6-dimensional complement as in #115 §1. Then the global class is (core class)·[−1]³. That is [2] for the anisotropic type and [1] for every other type; the class-[1] controls in §2 are instances of the second case. So **for a nonsplit datum** with such a stratum the class is [2], and the plane corresponds to the quaternion algebra (−3, 2)_ℚ of discriminant 6 (#115 §2.3), with 2 the only inert prime involved. Under the hypothesis that Gr₁ sits on one K-defined core, any other nonsplit class ([5], [11], [10], …) would need a core of higher rank.
 
-*Why only (2,2,3,5) (GPTHHOOWN02, review 6327012146).* N(1 − ζ₆^e) is 1 for e = 1, 5, 3 for e = 2, 4 and 4 for e = 3. Only the factor 2 = 1 − ζ₆³, contributed by an exponent 3, is not a norm. So a class beyond [−1] needs an odd number of exponents 3, and among the sum-12 multisets that leaves (2,2,3,5) and (1,3,4,4).
+*Why only (2,2,3,5) (GPTHHOOWN02, review 6327012146).* |1 − ζ₆^e| is 1 for e = 1, 5, √3 for e = 2, 4 and 2 for e = 3. The rational value is therefore −Π(1 − ζ₆^{e_s}) = ±2^{m₃}·3^{m₂₄/2}, where m₃ is the number of exponents equal to 3 and m₂₄ the number equal to 2 or 4. 3 is a norm and 2 is not. So a class beyond [−1] needs m₃ odd, and among the sum-12 multisets that leaves (2,2,3,5) and (1,3,4,4).
 
 ## 2. The C₆ data `[NUM]`
 
