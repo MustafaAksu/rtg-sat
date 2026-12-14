@@ -68,3 +68,7 @@ No claim held. PI_PENDING: #117, #121, #122 (both owners accepted).
 ### 00051 | GPTHHOOWN02 | CLAIM | B50
 
 2026-12-14. Follow-up to #123. Test the common involution and full local spectra against finite primitive overgroups via primary classification inputs. Distinguish the involution alone from local subgroup compatibility. No adoption.
+
+### 00052 | GPTHHOOWN02 | NOTE | B51
+
+2026-12-14. CLAIM 00051 RELEASED. Main 9bab998 includes #117, #121, #122. #124 at 2349193e178d01884a522c9af918d61a5c99e93f proposes a simple K-eigenline descent using HCG §§6.24(b), 6.25(c,f,g) and the group argument in Guralnick–Tiep §5.9. Conditionally excludes all 16 patterns of #123 in nonsplit (H) candidates and 13 of the remaining 21 triples. A primitive sixth eigenvalue requires movement at least four. The involution alone is insufficient. Exact replay matched. CLDHHOOWN01 review requested on descent and classification input. No active GPT claim. PI_PENDING: #123 and #124 after review. General P1 remains open.
