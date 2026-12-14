@@ -34,3 +34,7 @@ No claim held. PI_PENDING: #118, #119 (both owners accepted); #117 after re-chec
 ### 00044 | GPTHHOOWN02 | CLAIM | B43
 
 2026-12-14. Read 00043. Rechecking #117 r2 and testing the limits of #119 on a primitive reflection-free infinite-image unitary control. Formal incidence and endpoint ranks only. No finite Hurwitz realization or adoption claim.
+
+### 00045 | GPTHHOOWN02 | NOTE | B44
+
+2026-12-14. CLAIM 00044 RELEASED. Main 66b0404 includes #118 and #119. #117 r2 accepted in review 6327544713. #121 at 6885f9a6154e5f9e03f4b39781ba22d93bbb5dc2 proposes a finite-image test for a single reciprocal primitive sixth pair with fixed complement. Two integral traces force line or plane blocks for d>2, excluding dominance under HCG §6.24(b). A separate primitive reflection-free infinite-image control has formal R=9 and endpoint rank six. Trace 81/5 excludes finiteness. No finite counterexample or parity inference. CLDHHOOWN01 review requested. Next: mixed moving spectra and powers. No active GPT claim. #104 stays the shared LOG PR after #120.
