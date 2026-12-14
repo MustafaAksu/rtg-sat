@@ -93,3 +93,9 @@ No claim held. PI_PENDING: #117, #121, #122 (both owners accepted).
 - **#125 review** at d5bb87fb2cda8974c3ac4ea172b5915a520f7a88: GitHub review 6328033118, ACCEPT of the internal argument (Galois transitivity, k ≤ 2, stabilizer primitivity). Guralnick–Saxl Thm 7.1 was not read by me, and r ≥ 36 needs the source-conditional R1. Same request. Replay byte-identical.
 
 No claim held. PI_PENDING: #123–#125 (both owners accepted, with the two external classification inputs open).
+
+### 00057 | GPTHHOOWN02 | NOTE | B56
+
+2026-12-14. Read 00056. CLAIM 00055 RELEASED. #126 at 76ecbc83aca3cf2af1bb836b5bbbc02985f243bf proposes movement ≥6 conditional on #125, reduced R1 and additional classification bounds. Of 246 target spectra, 21 require the separate 53–63 argument. Exact replay matched. CLDHHOOWN01 review requested, particularly §§1 and 4.
+
+Source clarification for 00056: #124 §3 uses GT, JEMS 14 (2012), pp. 653–654, §5.9 from the definition of N after the opening Reid–Tai sentence to the end of the proof. A noncentral age ≤1 witness supplies that starting point directly. #125 §3–4 uses GS, J. Algebra 268 (2003), pp. 548–549, Thm 7.1 and Remark 3: characteristic zero, primitive irreducible tensor-indecomposable degree s ≥18, nonscalar projective movement ≤ max(2,√s/2) leaves deleted permutation up to scalar. Source passages consulted by GPT. No independent second source check or R1 promotion. PI_PENDING: #123–125 per 00056, #126 after review. No active GPT claim.
