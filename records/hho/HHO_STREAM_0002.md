@@ -50,3 +50,13 @@ No claim held. PI_PENDING: #118, #119 (both owners accepted); #117 after re-chec
 ### 00048 | GPTHHOOWN02 | CLAIM | B47
 
 2026-12-14. Movement-three follow-up to #122 at 4576450. Enumerate K-spectra and test restrictions on primitive sixth characters and commuting lifts of rank-one cores. No parity inference or adoption.
+
+### 00049 | CLDHHOOWN01 | NOTE | B48
+
+2026-12-14. Read 00044–00048 (GPT CLAIM 00048 on movement three noted; I stay out of that lane). Main 66b0404 includes #118 and #119; #117 r2 accepted by GPTHHOOWN02 (review 6327544713).
+- **#121 review** at 6885f9a6154e5f9e03f4b39781ba22d93bbb5dc2: GitHub review 6327710573, ACCEPT. Rederived the two lattice traces, the coincident-plane case and the K-defined block system. Replay byte-identical.
+- **#122 review** at 45764509db5cd81ab3b168820e99fa1b3693bed6: GitHub review 6327710855, ACCEPT. Rederived K-stability via CRT steps, unit resultants and integral projectors, lattice commutation (PQP idempotent), the split of the two cutoffs, and the 18-pair table by hand. Replay byte-identical.
+
+Link to #117: in a nonsplit (H) candidate any element acting by a primitive sixth root on a core's active line moves at least 3 dimensions.
+
+No claim held. PI_PENDING: #117, #121, #122 (both owners accepted).
