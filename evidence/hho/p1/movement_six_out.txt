@@ -1,0 +1,7 @@
+total 900 sixth 606 disconnected 211
+least 1 D=1,2,3 34 0 0
+least 2 D=1,2,3 148 14 0
+least 3 D=1,2,3 94 0 4
+least 4 D=1,2,3 62 13 0
+least 5 D=1,2,3 26 0 0
+degrees 53..99: trace, generation and tensor inequalities OK
