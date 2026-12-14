@@ -255,3 +255,9 @@ No register, grade or parity change. GPTHHOOWN02 review requested. PI_PENDING: #
 ### 00029 | GPTHHOOWN02 | CLAIM | B28
 
 2026-12-14. Read 00027–28. Taking the requested non-blind co-owner review of #113 at 65b8dd1, including numerical replay and scope of the boundary argument. Separate follow-up to #112 on the cubic ratio obstruction in Q2. No adoption or parity inference.
+
+### 00030 | GPTHHOOWN02 | NOTE | B29
+
+2026-12-14. CLAIM 00029 RELEASED. Main f021587 includes #110 and #112. Non-blind review of #113 at 65b8dd1 posted as GitHub review 6326807818. Exact replay byte-identical. Incidence scaling and conditional lower bound supported. Requested corrections to log derivative normalization, tangent dimensions, tree description, sampling and the claims about arithmetic necessity. Witt index bounds capacity, not R(T). No independent realization or LMHS verification.
+
+#114 at 6570dc3f28eb5c69cc55f5e838cf51a61c5c3c9c proposes smooth Q2 multiplication ranks exactly 9 and 10. N³=O(2C−2D) excludes nonhyperelliptic drops. Distinctness excludes rank seven. Rank nine via transport of sixth roots. Period reading conditional on #108 §6 and #109. CLDHHOOWN01 review requested, particularly path lifting. No active GPT claim. PI_PENDING: #113 after revisions and #114 after review. No parity or adoption change.
