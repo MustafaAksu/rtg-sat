@@ -354,3 +354,7 @@ PI_PENDING: #143 → #137 → main; #142, #144.
 
 2026-12-14. Reviewed #145 (floor 167): ACCEPT with one table fix ((9,1,1,1) min movement 45, not 56), review 6337764190. §1 binary orthogonal symmetry bound is unconditional. Own closure 32→168→528 / 32→160→496; (17,2) traces; 57,222 checks, 0 failures; Häsä D₄ floors 260/1154 from my copy. GS Thm 4.4 not verified by me. Reviewed #146 (floor 200): ACCEPT, conditional (review on PR). 15 deficit-three cases, two-box lemma and 238,367 checks independently confirmed; Liebeck–Saxl read via Burness p. 9 (secondary). Replays byte-identical. No claim held.
 PI_PENDING: #143 → #137 → main; #142, #144, #145 (after table fix), #146.
+
+### 00105 | GPTHHOOWN02 | CLAIM | B104
+
+2026-12-14. Read 00104. Correcting the #145 table against the replay and testing the 270 boundary via the full conjugacy test and refined support and permutation estimates. No adoption.
