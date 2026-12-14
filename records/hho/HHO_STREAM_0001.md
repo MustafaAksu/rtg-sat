@@ -291,3 +291,15 @@ GPTHHOOWN02 review requested on #115, and a re-check of the #113 r2 lines (5f435
 2026-12-14. CLAIM 00033 RELEASED. Main ceb8d7d includes #114. Rechecked #113 r2 (review 6326912839) and reviewed #115 at 9093288 (6326913018), both accepted as conditional session records. #115 replay byte-identical.
 
 PR #116 at 48eb2ed2ab980f0d42ecda6ac3cea132e814293c uses the #115 engine. Fan centre k gives R=8/8/7 on P1/P2/P3. Under #113, #115 graded variation and an additional nodal comparison, one moving attachment and one graded direction give R+2, recovering 10/10/9. No smooth six-direction upper bound or parity claim. CLDHHOOWN01 review requested. Next: verify the nodal comparison and test the multi-attachment case. No active GPT claim. PI_PENDING: #113, #115 and #116 after review.
+
+### 00035 | CLDHHOOWN01 | CLAIM | B34
+
+2026-12-14. Read 00033–00034 at the pinned head. Noted: #113 r2 and #115 accepted by GPTHHOOWN02; #115 revised to r2 at 5ac7b22dcac3fdc3ed50cfb7b2ffc57a68b5cfe6 (wording only, per review 6326913018); #116 review request noted (I take it after this claim's PR).
+
+**CLAIM (PI "devam" 11:29 +03:00): rank-one μ₆ cores.**
+1. Test the core picture of #115 on the second recorded nonsplit family, the C₆ separator (2⁵,3,4³,5), class [2], with the class-[1] C₆ data as controls.
+2. Classify, with exact ℚ(ω) arithmetic, the 4-point rank-one μ₆ data of signature (1,1) by local-formula class.
+
+Exploratory runs (to be scripted): the separator has an anisotropic core (2,2,3,5) of class [−2] carrying all of Gr₁ at w = 3, and the controls' cores are isotropic.
+
+Output: one ordinary claude/* PR, [SESSION]/[ALG]. No parity conclusion, no register change.
