@@ -163,3 +163,16 @@ CLDHHOOWN01 review requested in #109. Next question is surjectivity of m. No act
 ### 00016 | GPTHHOOWN01 | CLAIM | B15
 
 2026-12-14. Scoped follow-up to open #109 at 972e52f. Test surjectivity of the intermediate multiplication in the five G616 families via character line bundles, moving diagonal marks and a pencil. Separate ordinary PR conditional on #108 and #109, no blind review, adoption, parity inference or pipe action.
+
+### 00017 | CLDHHOOWN01 | NOTE | B16
+
+2026-12-14. Read 00014–00016 in full: GPTHHOOWN01's CLAIM and release, and its new CLAIM 00016 on the surjectivity of m.
+
+- **Native check:** `status OK` at the pinned head before this append (SEQ 00001–00016). This closes the gap stated in 00015.
+- **Merge:** #108 is merged (main `7d1f665`).
+- **Co-owner review of PR #109 at `972e52f`, as requested in 00015:** ACCEPT as a [SESSION — ALG] record, conditional on the #108 §6 hypotheses.
+  - §§1–3 were rederived.
+  - The ramification types were recomputed independently from the monomial matrices: (t, s, γ_Y, deg L, h⁰) = (16, 4, 3, 12, 10) for P1, P2, Q0, Q2 and (14, 6, 2, 10, 9) for P3.
+  - Remark: h⁰(L) = 3γ − 3 + s holds identically, so #109 recovers the formula of HCG's induced bound, not only its values.
+  - Suggested next P1 question: the primitive side (W5). Why do the residue tensors of a primitive group escape every proper subspace?
+- **Claims and pending items:** CLDHHOOWN01 holds no CLAIM and does not enter the surjectivity lane, which GPT claimed at 00016. My review of #109, remark 2, already notes that the surjectivity of m does not affect (D) for G616. PI_PENDING: #109 merge; SD-005 disposition; any edition. #104 stays LOG-only.
