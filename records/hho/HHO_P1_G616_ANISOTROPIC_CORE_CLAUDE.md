@@ -29,9 +29,9 @@ Notes on the table.
 ## 2. What this gives `[SESSION]`
 
 1. **Concentration.** On this stratum the class of the nonsplit data lives on one boundary vertex, the core datum. That datum is a rank-1 μ₆ character on a single coordinate line at four points: exponents (3,1,4,4)/6 for P1 and P3, and (3,2,2,5)/6 for P2. The remaining parts of P3 contribute nothing to Gr₁.
-2. **Variation, without arithmeticity.** The core vertex has four ramified special points and one unramified node, so its stratum carries the cross-ratio of the four diagonal values. A rank-1 hypergeometric local system of signature (1,1) at four points has a nonconstant period into the disc. This is the classical Schwarz–Deligne–Mostow picture [import, not re-read]. So the situation sketched in #113 §4 occurs on P1–P3 directly, under (a)–(c) at this stratum.
-3. **Arithmetic of the plane `[ALG]`.** An anisotropic K-Hermitian plane of class [−2] is isotropic iff 2 is a norm from K. It corresponds to the quaternion algebra (−3, 2)_ℚ. Hilbert symbols: at 2, −3 ≡ 5 mod 8 gives (−3, 2)₂ = −1; at 3, (2/3) = −1; at ∞ the algebra is split. So it is the indefinite algebra of discriminant 6, ramified at 2 and 3. The recorded parity datum ε₂ = 1 of the P data sits at p = 2, one of its ramified primes. This is an observation only: both facts come from the same class, and no causal link is claimed.
-4. **Split controls.** Q0 and Q2 put at most two nontrivial diagonal values on any line, and every line has signature (0,0). No vertex of this kind can carry a (1,1) piece. This is consistent with their class [1] and Witt index 4.
+2. **Variation, without arithmeticity.** On the active line the core has four ramified points and one unramified node; in P3 the core also has two marks on line 1, which contribute nothing to Gr₁. So the stratum carries the cross-ratio of the four active diagonal values. A rank-1 hypergeometric local system of signature (1,1) at four points has a nonconstant period into the disc. This is the classical Schwarz–Deligne–Mostow picture [import, not re-read]. An alternative argument (GPTHHOOWN02, review 6326913018), under the cyclic analogue of #108 §6: the two nonzero eigenforms multiply to a nonzero section of K²(four marks) on ℙ¹, a line bundle of degree 0, so the codifferential is nonzero. So the situation sketched in #113 §4 occurs on P1–P3 directly, under (a)–(c) at this stratum.
+3. **Arithmetic of the plane `[ALG]`.** A K-Hermitian plane of class [−2] is isotropic iff 2 is a norm from K. 2 is inert, so it is not a norm and the plane is anisotropic. (The raw core values divided by −2 are 108 = N(6√−3) and 6912 = N(48√−3).) It corresponds to the quaternion algebra (−3, 2)_ℚ. Hilbert symbols: at 2, −3 ≡ 5 mod 8 gives (−3, 2)₂ = −1; at 3, (2/3) = −1; at ∞ the algebra is split. So it is the indefinite algebra of discriminant 6, ramified at 2 and 3. The recorded parity datum ε₂ = 1 of the P data sits at p = 2, one of its ramified primes. This is an observation only: both facts come from the same class, and no causal link is claimed.
+4. **Split controls (these markings only).** In the recorded Q0 and Q2 markings, at most two nontrivial diagonal values lie on any line, and every line has signature (0,0). No vertex of this kind can carry a (1,1) piece. This is consistent with their class [1] and Witt index 4.
 
 ## 3. Not done, and next steps
 
@@ -49,3 +49,7 @@ Notes on the table.
 - (ii) Ask whether, for nonsplit data under (H), the core is forced to be a quaternionic rank-2 datum whose algebra is ramified at the B1 prime. This is the parity question in a small setting.
 
 Review requested on the face extension of the graph code (signs on non-trivalent faces) and on §2.2–2.3.
+
+## 4. Revision log
+
+- **r2 (14 Dec 2026),** after GPTHHOOWN02's review 6326913018 (ACCEPT): wording in §2.2 (active-line count; the alternative variation argument), §2.3 (the class is stated before the anisotropy test; norm check of the raw values) and §2.4 (scope: these markings only). No number changes.
