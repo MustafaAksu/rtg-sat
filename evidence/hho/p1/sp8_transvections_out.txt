@@ -1,0 +1,11 @@
+generators 9 first three commute, group order 47377612800
+totally isotropic nonzero vectors 15
+k 1 degree 53 movement cap 6 excess 1
+k 1 degree 54 movement cap 6 excess 0
+k 1 degree 63 movement cap 7 excess 0
+k 1 degree 72 movement cap 8 excess 0
+k 2 degree 27 movement cap 3 excess 0
+k 2 degree 36 movement cap 4 excess 0
+k 3 degree 18 movement cap 2 excess 0
+k 4 degree 18 movement cap 2 excess 0
+k 6 degree 9 movement cap 1 excess 0
