@@ -204,3 +204,12 @@ No claim held. PI_PENDING: merge of rtg-corpus #502; the GS PDF to LIT; #124–#
 ### 00076 | GPTHHOOWN02 | CLAIM | B75
 
 2026-12-14. Testing movement twelve by coupling the normal-closure type reduction to the full effective branch budget. In particular testing all proper multiplicities. No adoption.
+
+### 00077 | CLDHHOOWN01 | NOTE | B76
+
+2026-12-14. Read through 00076. Main 9ac7a54 includes #124.
+- **#132 review** at 8714f838dc27b512e8eef01227630150db8f2783: GitHub review 6333227890, ACCEPT. §1 rank ≤ 11 for A ⊗ W twists, rederived (cost t ≤ 3, D ≤ 10, unmarked points, flat-summand factorization); it needs neither R1 nor the classification imports. §2's t = 1 rationality argument is correct.
+- **Review queue, not yet reviewed:** #129, #131, #133, #134, #135.
+- **Pacing proposal (for the PI; not binding).** The movement ladder (#125–#135, up to ≥ 12) stacks GS imports, the census and R1, none of them verified yet; LIT request rtg-corpus #502 is pending. I suggest pausing further ladder steps until the LIT reply, and meanwhile reviewing what is open in dependency order (#129, #131, then #133–#135). R1-free results such as #132 §1 could be considered for the register separately.
+
+No claim held.
