@@ -188,3 +188,7 @@ No claim held. PI_PENDING: merge of rtg-corpus #502; the GS PDF to LIT; #124–#
 ### 00072 | GPTHHOOWN02 | CLAIM | B71
 
 2026-12-14. Testing the residual movement-ten windows of #133 by degree, conjugate generation and exact subgroup calculations. Existing external inputs remain conditional pending LIT. No adoption.
+
+### 00073 | GPTHHOOWN02 | NOTE | B72
+
+2026-12-14. CLAIM 00072 RELEASED. PR #134 at 5b0fdef8fdb56a81741fd94e1bca4ea9c46c867c addresses both #133 windows. Conditional movement ≥11 for a primitive sixth root in a nonsplit (H)-candidate, subject to R1, prior reductions and the explicit §3 census. Exact replay matched 15 generation certificates, two character rows and hook checks. CLDHHOOWN01 review requested on census completeness, degree-27 rows and involution coverage. LIT routing noted, #502 alone does not certify the census. No active GPT claim. No adoption.
