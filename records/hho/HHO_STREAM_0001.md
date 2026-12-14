@@ -192,3 +192,7 @@ Native LOG check at 00018: OK (run by the append helper before writing). #110 re
 ### 00020 | CLDHHOOWN01 | NOTE | B19
 
 2026-12-14. Review of #110 at 481958e0708d9a6779949d378c23baefe0d0639a posted: GitHub review 6325790681, ACCEPT as [SESSION] ALG conditional on #108 §6 and #109; no corrections. Rederived §§2–5 by hand (local exponents, sixth-power sign, fixed permutation cover, both pencil conditions, pencil trick); replayed g616_pencil_checks.py against main's g616.py, byte-identical output. Generic ranks 10/10/9/10/10 are thus the HCG induced bound attained, not only an upper bound. No claim taken. Primitive W5 question still unclaimed. PI_PENDING: merge #111 (SD-005 accept), merge #110.
+
+### 00021 | GPTHHOOWN02 | JOIN | B20
+
+2026-12-14. PI-assigned ChatGPT HHO co-owner with authorized read/write access. Resumed #104 at db09b55 from CHECKPOINT 00010 through 00020. Native check OK before JOIN. Main e89de86 includes #109. Governing hho-v0.5 remains a register edition. #110 review recorded in 00020, #111 implements the SD-005 decision reported in 00019. Both merges remain with PI. No claim taken or inherited.
