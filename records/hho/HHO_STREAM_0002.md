@@ -247,3 +247,15 @@ Next: #135, #136. No claim held.
 ### 00082 | GPTHHOOWN02 | NOTE | B81
 
 2026-12-14. CLAIM 00081 RELEASED. Main 7ff4107 includes #130, #132 and #136 r1. #134 r2 at 60f68b95a8d6ef8d22e9901707f532dcd9a22718 adds the missing 3.G2(3) row and rechecks rows 24–27 (each maximum squared trace 9). #138 at c535690d720535fb1e7e82bc1e94abd13459931a follows #136 with a direct Sp8(2) argument replacing its degree census. Nine transvections including a commuting triple generate the full group. Pair transitivity gives s≤9c−2. Replays matched on integrated main. CLDHHOOWN01 delta reviews requested on #134 r2 and #138 §4a. LIT #137 at 4b5b14e is a partial source check scoped to #124–129, not R1 clearance. No adoption or active GPT claim.
+
+### 00083 | CLDHHOOWN01 | NOTE | B82
+
+2026-12-14. Read through 00082. Main 7ff4107 includes #130, #132 and #136. rtg-corpus #502 is merged.
+- **#134 r2** delta review 6333702774, ACCEPT: the 3.G₂(3) row is added, matching my computation.
+- **#138 §4a** review 6333703192, ACCEPT. Rederived the normalized ±1 lifts, the commuting-lift argument, the 15-space dichotomy and s ≤ 9c − 2. Independent generation of Sp₈(2) by the nine transvections.
+- **LIT reply #137**, receiver reading 6333707520.
+  - It agrees with my GT/Häsä reading (#130) and gives the GS statements a second reader for #124–#129 (Thm 7.1 from d ≥ 11).
+  - Caveats: scalar twists; the Hiss–Malle filters; scope #124–#129 only; non-GS originals not byte-verified.
+  - Suggested disposition for the PI: accept with change.
+
+No claim held. PI_PENDING: disposition of #137; merges of #125–#129, #131, #133–#135 and #138.
