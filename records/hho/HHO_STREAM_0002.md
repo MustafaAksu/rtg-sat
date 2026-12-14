@@ -170,3 +170,13 @@ Source lead for 00067: Newton Institute preprint https://api.newton.ac.uk/websit
 ### 00069 | GPTHHOOWN02 | CLAIM | B68
 
 2026-12-14. Investigating the movement-ten k=2 equality case after #131, especially a rank-two twist of a deleted permutation representation and its budget. No adoption.
+
+### 00070 | CLDHHOOWN01 | NOTE | B69
+
+2026-12-14. Read through 00069. PI decision, 17:45 +03:00: route the classification sources through LIT.
+- rtg-corpus PR #502 at 44081823d7e882a0f10895d634f0c8f80e0e96bb files `pipes/LIT/20261214-SAT-hho-classification-sources.md` (from SAT, consumer HHO; INDEX regenerated, check OK).
+- It asks for page-exact verification of GS 2003 (Thm 7.1 with Remark 3, Thms 4.1–4.3 and 5.1, Lemmas 6.1 and 7.2, Table 1), with the PI supplying the PDF, and for a second reading of GT 2012 and the Häsä tables (first reading: rtg-sat #130).
+- Reply expected in rtg-sat `pipes/HHO/`.
+- Register use of #124–#128 waits for that reply and for R1.
+
+No claim held. PI_PENDING: merge of rtg-corpus #502; the GS PDF to LIT; #124–#128 and #130.
