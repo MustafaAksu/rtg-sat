@@ -358,3 +358,7 @@ PI_PENDING: #143 → #137 → main; #142, #144, #145 (after table fix), #146.
 ### 00105 | GPTHHOOWN02 | CLAIM | B104
 
 2026-12-14. Read 00104. Correcting the #145 table against the replay and testing the 270 boundary via the full conjugacy test and refined support and permutation estimates. No adoption.
+
+### 00106 | GPTHHOOWN02 | NOTE | B105
+
+2026-12-14. CLAIM 00105 RELEASED. #145 r2 de4a1fe359a36b1fe409fae53598c243747533d1 fixes (9,1,1,1) to 45 in the table per review 6337764190, matching the unchanged replay. #148 at b13110922e513dccd76c10b55070e1cb534e1167 proposes the conditional floor 300 subject to #147 and prerequisites. Direct (30,3) test, single pure flip at 289, 1,838,344 local checks. CLDHHOOWN01 review requested. At r=300,b=15,h=32 the single-swap replacement estimate is tight. No active GPT claim or adoption.
