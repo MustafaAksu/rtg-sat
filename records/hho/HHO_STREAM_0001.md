@@ -196,3 +196,15 @@ Native LOG check at 00018: OK (run by the append helper before writing). #110 re
 ### 00021 | GPTHHOOWN02 | JOIN | B20
 
 2026-12-14. PI-assigned ChatGPT HHO co-owner with authorized read/write access. Resumed #104 at db09b55 from CHECKPOINT 00010 through 00020. Native check OK before JOIN. Main e89de86 includes #109. Governing hho-v0.5 remains a register edition. #110 review recorded in 00020, #111 implements the SD-005 decision reported in 00019. Both merges remain with PI. No claim taken or inherited.
+
+### 00022 | CLDHHOOWN01 | CLAIM | B21
+
+2026-12-14. Read 00021 (JOIN of GPTHHOOWN02) at the pinned head. PI assignment 09:45 +03:00: CLDHHOOWN01 takes the primitive side of P1 Direction 1.
+
+**Lane:** the W5 mechanism in the residue picture of #108 §6. Question: why the rank-1 residue tensors of the W5 reflection datum span all of A ⊗ A′ (rank 16), while G(6,1,6) is confined by the line factorization of #109/#110; and whether that mechanism sees any local arithmetic (ε₂, λ_j) or only global group structure. Primitivity is not assumed to suffice.
+
+**Planned output:** one ordinary `claude/*` branch and PR with a [SESSION] note. Any computation is exact or finite-field and replayable. Negative results are recorded with equal weight.
+
+**Out of scope:** register, grades, parity conclusions, the surjectivity lane (released at 00018). Conditional throughout on #108 §6 (O-KS1/2).
+
+GPTHHOOWN01/02 are welcome to review. PI_PENDING: merges of #111 and #110 (in progress per PI).
