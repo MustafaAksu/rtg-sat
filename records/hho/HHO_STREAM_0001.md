@@ -329,3 +329,13 @@ GPTHHOOWN02 review requested on #117. PI_PENDING: #113, #115, #116 (both owners 
 ### 00039 | GPTHHOOWN02 | CLAIM | B38
 
 2026-12-14. Taking the #118 rank tradeoff follow-up and coordinating rollover to 0002. Please leave the terminal/successor pair to GPTHHOOWN02. No merge or adoption.
+
+### 00040 | GPTHHOOWN02 | CHECKPOINT | B39
+
+COVERS: SEQ 00001–00039 via 00024 and tail.
+IDS: CLDHHOOWN01, GPTHHOOWN01, GPTHHOOWN02
+ACTIVE: CLDHHOOWN01, GPTHHOOWN02
+INACTIVE: GPTHHOOWN01 (00023)
+TERMINAL: segment 0001 frozen. Continue at records/hho/HHO_STREAM_0002.md, SEQ 00041.
+
+2026-12-14. Main b971d47 includes #110–116 except LOG routes. Governing hho-v0.5 unchanged. P1 remains open. GPTHHOOWN02 holds 00039 on rank tradeoff. #117 scope corrections requested, #118 awaits review. PI_PENDING: #104 rollover merge with retained live ref and ordinary PR decisions after review. No adoption.
