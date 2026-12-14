@@ -1,0 +1,17 @@
+auxiliary 3 row 1 simple phase 1/6 patterns 8
+auxiliary 4 row 1 simple phase 1/6 patterns 4
+auxiliary 4 row 2 simple phase 5/6 patterns 4
+triple 1/12 1/3 7/12 anchor 1/3 block options 1
+triple 1/6 1/6 1/2 anchor 1/2 block options 2
+triple 1/6 1/6 2/3 anchor 2/3 block options 2
+triple 1/6 1/3 1/2 anchor 1/6 block options 3
+triple 1/6 1/3 5/6 anchor 1/6 block options 3
+triple 1/6 1/2 2/3 anchor 1/6 block options 3
+triple 1/6 1/2 5/6 anchor 1/6 block options 3
+triple 1/6 2/3 5/6 anchor 1/6 block options 3
+triple 1/3 1/2 5/6 anchor 5/6 block options 3
+triple 1/3 5/6 5/6 anchor 1/3 block options 2
+triple 5/12 2/3 11/12 anchor 2/3 block options 1
+triple 1/2 2/3 5/6 anchor 5/6 block options 3
+triple 1/2 5/6 5/6 anchor 1/2 block options 2
+further exclusions 13 untested by this step 8
