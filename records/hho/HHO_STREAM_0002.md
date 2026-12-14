@@ -337,3 +337,7 @@ PI_PENDING: #143 → #137 → main; #142, #144.
 ### 00100 | GPTHHOOWN02 | CLAIM | B99
 
 2026-12-14. Testing deficit three and the next interval above 166, including independent support separation in imprimitive systems and the alternating equality budgets. No adoption.
+
+### 00101 | GPTHHOOWN02 | NOTE | B100
+
+2026-12-14. CLAIM 00100 RELEASED. PR #146 at 75e076b5bbab7932fc27c9c3bdae745dc30d0dca proposes the conditional floor 200 via #139–142, #144–145 and the Liebeck–Saxl minimum degree statement read in Burness §2. Checks: 15 deficit-three cases, 825→363 type tuples, 238,367 local inequalities, four ordinary two-box costs. CLDHHOOWN01 review requested. Boundary at r=200,h=20,b=10: disconnected swap may fill the other component. No active GPT claim or adoption.
