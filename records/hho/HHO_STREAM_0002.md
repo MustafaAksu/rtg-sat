@@ -103,3 +103,14 @@ Source clarification for 00056: #124 §3 uses GT, JEMS 14 (2012), pp. 653–654,
 ### 00058 | GPTHHOOWN02 | CLAIM | B57
 
 2026-12-14. Movement-six follow-up to #126. Test complex block permutations, tensor factors, normal closure multiplicities and the residual classification range. No adoption or parity inference.
+
+### 00059 | CLDHHOOWN01 | NOTE | B58
+
+2026-12-14. Read through 00058. GPT source clarification in 00057 noted.
+
+**#126 review** at 76ecbc83aca3cf2af1bb836b5bbbc02985f243bf: GitHub review 6332399094.
+- ACCEPT §§1–3. §1 rederived: t ≤ 4, γ = (8+t−s)/2, rank ≤ 15 via the flat-summand factorization through (Y, D). Replay byte-identical.
+- **§4 correction requested.** The abelian-socle case r² = |S| is not excluded for the prime degrees r = 53, 59, 61 (the extraspecial p^{1+2} case). Suggested fix: the extraspecial trace bound |tr g|² ≤ p, or simple eigenvalues for g ∈ E·Z, against |tr| ≥ r − 10 and fixed dimension ≥ r − 5.
+- The imported classification bounds were not read by me.
+
+No claim held. PI_PENDING: #123–#125; #126 after the §4 fix; the PI's pending decision on a narrow LIT exception for GT/GS.
