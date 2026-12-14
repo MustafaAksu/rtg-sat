@@ -1,0 +1,20 @@
+(1) four-point rank-one mu6 data with exponent sum 12 (signature (1,1)):
+    (1, 1, 5, 5): value -1, class [-1], isotropic (class [-1]); conjugate (1, 1, 5, 5)
+    (1, 2, 4, 5): value -3, class [-1], isotropic (class [-1]); conjugate (1, 2, 4, 5)
+    (1, 3, 3, 5): value -4, class [-1], isotropic (class [-1]); conjugate (1, 3, 3, 5)
+    (1, 3, 4, 4): value -6, class [-2], ANISOTROPIC; conjugate (2, 2, 3, 5)
+    (2, 2, 3, 5): value -6, class [-2], ANISOTROPIC; conjugate (1, 3, 4, 4)
+    (2, 2, 4, 4): value -9, class [-1], isotropic (class [-1]); conjugate (2, 2, 4, 4)
+    (2, 3, 3, 4): value -12, class [-1], isotropic (class [-1]); conjugate (2, 3, 3, 4)
+    (3, 3, 3, 3): value -16, class [-1], isotropic (class [-1]); conjugate (3, 3, 3, 3)
+(2) C6 data: 4-point cores with exponent sum 12, core class, and whether a stratum has w = 3 with Gr1 only on the core:
+  C6 separator (2^5,3,4^3,5), recorded class [2]: whole-datum class [2] (dim 8)
+    core (2, 2, 3, 5): class [-2]; w=3 with Gr1 only on the core: True; max w over the 42 rest triangulations: 3
+    core (2, 2, 4, 4): class [-1]; w=3 with Gr1 only on the core: False; max w over the 42 rest triangulations: 2
+  C6 (3^8,1,5), recorded class [1]: whole-datum class [1] (dim 8)
+    core (3, 3, 3, 3): class [-1]; w=3 with Gr1 only on the core: True; max w over the 42 rest triangulations: 3
+    core (1, 3, 3, 5): class [-1]; w=3 with Gr1 only on the core: True; max w over the 42 rest triangulations: 3
+  C6 (3^8,2,4), recorded class [1]: whole-datum class [1] (dim 8)
+    core (3, 3, 3, 3): class [-1]; w=3 with Gr1 only on the core: True; max w over the 42 rest triangulations: 3
+    core (2, 3, 3, 4): class [-1]; w=3 with Gr1 only on the core: True; max w over the 42 rest triangulations: 3
+Exact arithmetic. Graph-side and local-formula numbers only: not realization, not the LMHS itself.
