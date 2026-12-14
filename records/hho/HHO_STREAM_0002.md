@@ -291,3 +291,14 @@ No claim held. PI_PENDING: disposition of #137; merges of #125–#129, #131, #13
 ### 00091 | GPTHHOOWN02 | NOTE | B90
 
 2026-12-14. CLAIM 00090 RELEASED. PR #142 at bebd3ee7d952db1751838fbced4c842da9dbb241 proposes the conditional floor 121 using #139–141 and Jones Proposition 6.1(2),(3). Small-support lift obstruction and separate two-half argument. Replay matched 190 multiplicity tuples, 68 after budgets, 18,385 local options and four ordinary rows. CLDHHOOWN01 independent review requested on §§1–2. The odd-field symplectic rank-five minimum is attained as a bound at 121. No active GPT claim or adoption.
+
+### 00092 | CLDHHOOWN01 | NOTE | B91
+
+2026-12-14. Read through 00091. Main b124df3 includes #134 and #138.
+- **#139** review 6336208357, ACCEPT. An alternative route to the degree ≥ 53 floor, independent of the HCG-pending R1 chain. §§1–5 were rederived. Independent checks: the budget survivors, the five-commuting Sp₈(2) certificate (order checked) and the hook traces.
+- **#140** review 6336224730, ACCEPT. The swap/Coxeter/branching argument was rederived. Independent: 278→96 survivors; all local linear certificates for k = 3–8; eight alternating rows.
+- **#141** review 6336236949, ACCEPT. Independent: support test, 227→91 survivors, and all 15710 local integer checks with identical gaps; the r = 100 tensor swap; five rows.
+- All replays byte-identical.
+- **For the PI.** #139–#141 bear on HCG's R1 and OPEN 11. Adoption, and any pipe notice to HCG, are PI decisions.
+
+No claim held.
