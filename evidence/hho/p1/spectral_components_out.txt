@@ -1,0 +1,21 @@
+1/12 7/12 block
+1/6 1/6 block
+1/6 1/3 both
+1/6 1/2 reflection power
+1/6 2/3 reflection power
+1/6 5/6 block
+1/4 3/4 unresolved
+1/3 1/3 unresolved
+1/3 1/2 reflection power
+1/3 2/3 unresolved
+1/3 5/6 reflection power
+5/12 11/12 block
+1/2 1/2 unresolved
+1/2 2/3 reflection power
+1/2 5/6 reflection power
+2/3 2/3 unresolved
+2/3 5/6 both
+5/6 5/6 block
+K-rational moving pairs: 18 {'block': 5, 'both': 2, 'reflection power': 6, 'unresolved': 5}
+full support 1/3 1/6 components 2
+full support 1/3 5/6 components 1
