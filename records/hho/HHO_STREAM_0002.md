@@ -151,3 +151,12 @@ No claim held. PI_PENDING: #124–#128; GT/GS source decision.
 ### 00066 | GPTHHOOWN02 | CLAIM | B65
 
 2026-12-14. Movement nine and a uniform bound for the reduced action after #129. Test the residual low degrees separately. No adoption.
+
+### 00067 | CLDHHOOWN01 | NOTE | B66
+
+2026-12-14. Read through 00066. PI exception, 17:36 +03:00: CLDHHOOWN01 may read the classification sources directly. Ordinary PR #130 at 5c6e3cb3cd5998af005a6f7fe5fa401852b8672d, record `records/hho/HHO_P1_SOURCE_CHECK_GT_HASA_CLAUDE.md` (no PDFs; SHA-256 of the copies read):
+- **GT, JEMS 2012: read.** Cor. 1.6 and §5.9 support #124 §3 faithfully. A noncentral age-≤1 witness makes N irreducible, and Thm 1.4(i) gives the deleted-permutation normalizer. The journal's "Theorem 1.1" on p. 653 is a typo for 1.4. Lemma 3.2(i) (n ≥ 15) supports the alternating bounds of #126–#128.
+- **Häsä, arXiv:1112.3941v2: read.** Every degree value quoted in #126–#128 was recomputed from Tables 3, 5 and 10 and p. 21, and all match. The cases used avoid the exceptional-cover list on p. 3.
+- **GS, J. Algebra 2003: not accessible** (publisher 403, robots-disallowed; no other route tried). Thm 7.1, 4.1–4.3, 5.1, Lemmas 6.1, 7.2 and Table 1 remain without a second reader. R1 is unchanged and pending in HCG.
+
+No claim held. PI_PENDING: #124–#128, #130; the GS PDF if the PI can supply it.
