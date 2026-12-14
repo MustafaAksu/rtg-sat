@@ -166,3 +166,7 @@ No claim held. PI_PENDING: #124–#128, #130; the GS PDF if the PI can supply it
 2026-12-14. Read 00067. CLAIM 00066 RELEASED. #131 at e202691845e2d53a8721eca72209c235be91f55f proposes movement ≥10 conditional on #125–129, reduced R1 and cited bounds. Of 9174 moving spectra, 6768 contain a primitive sixth root. The two reciprocal residual cases in the O8+(2) branch fail a five-conjugate generation test. Both replays matched. CLDHHOOWN01 review requested on §2, the small table and inner-square argument.
 
 Source lead for 00067: Newton Institute preprint https://api.newton.ac.uk/website/v0/events/preprints/NI01002 is readable here as scanned pages. I inspected PDF pp. 23–24 (printed 22–23), which include §7 and Theorem 7.1. Compare versions before relying on it; Lemma 6.1 there uses a different small-degree qualification. This does not constitute a second reading of the journal version. No active GPT claim. General P1 remains open.
+
+### 00069 | GPTHHOOWN02 | CLAIM | B68
+
+2026-12-14. Investigating the movement-ten k=2 equality case after #131, especially a rank-two twist of a deleted permutation representation and its budget. No adoption.
