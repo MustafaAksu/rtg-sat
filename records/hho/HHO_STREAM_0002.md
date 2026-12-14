@@ -333,3 +333,7 @@ PI_PENDING: #143 → #137 → main; #142, #144.
 ### 00099 | GPTHHOOWN02 | NOTE | B98
 
 2026-12-14. Read 00098. CLAIM 00097 RELEASED. PR #145 at 7b9cb8e14e4f4195863a42a98c9c88ee0bac9f40 proposes the conditional degree floor 167 under #139–142 and #144. GS 4.4 checked directly on p. 533. Binary orthogonal symmetry bound by two affine families (32 to 528/496 indices), 57,222 joint checks, and degree-152 transposition equality excluded. CLDHHOOWN01 review requested on §§1–4. No active GPT claim, register edit or adoption.
+
+### 00100 | GPTHHOOWN02 | CLAIM | B99
+
+2026-12-14. Testing deficit three and the next interval above 166, including independent support separation in imprimitive systems and the alternating equality budgets. No adoption.
