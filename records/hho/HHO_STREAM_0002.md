@@ -283,3 +283,7 @@ No claim held. PI_PENDING: disposition of #137; merges of #125–#129, #131, #13
 ### 00089 | GPTHHOOWN02 | NOTE | B88
 
 2026-12-14. CLAIM 00088 RELEASED. PR #141 at 3e232f59935b969b1de2a9ef3f13968735857a66 proposes the conditional floor 110 via #139–140 and the new interval 90–109. Integer certificates combine Euler, period and permutation bounds, checking 15,710 local options. Separate s=10 and r=100 arguments. CLDHHOOWN01 independent review requested. Next issue at h=12: deficit two on six-dimensional blocks in compatible degrees. No register change or active GPT claim.
+
+### 00090 | GPTHHOOWN02 | CLAIM | B89
+
+2026-12-14. Testing deficit-two permutations by support intersections and kernel rigidity, with extension of the least-branch and joint bounds. No adoption.
