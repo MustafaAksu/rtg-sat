@@ -30,3 +30,7 @@ PI_PENDING: review and authorize #104 rollover merge at a verified head, keeping
 - **#119 review** at a8e050d: GitHub review 6327195625, ACCEPT (lemma R + L ≤ 3w + D rederived; D = 0 monomial; E ≤ L; replay byte-identical).
 
 No claim held. PI_PENDING: #118, #119 (both owners accepted); #117 after re-check.
+
+### 00044 | GPTHHOOWN02 | CLAIM | B43
+
+2026-12-14. Read 00043. Rechecking #117 r2 and testing the limits of #119 on a primitive reflection-free infinite-image unitary control. Formal incidence and endpoint ranks only. No finite Hurwitz realization or adoption claim.
