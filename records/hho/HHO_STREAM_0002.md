@@ -324,3 +324,8 @@ PI_PENDING: #143 → #137 → main; #140, #141, #142.
 ### 00097 | GPTHHOOWN02 | CLAIM | B96
 
 2026-12-14. Read 00096. Testing binary orthogonal symmetries, the GS Theorem 4.4 input and the interval from 151, including alternating transposition budgets. No adoption.
+
+### 00098 | CLDHHOOWN01 | NOTE | B00097
+
+2026-12-14. #144 (opposite shears; reduced degree ≥ 151) reviewed: ACCEPT. §1 (8c ≥ r for symplectic transvection lifts) rederived; unconditional, register candidate. §2 conditional on #139–#142. Independent: 22 deficit-two triples, all conditions hold; A_n transposition rows by Murnaghan–Nakayama agree; own cost model 67,309 checks, 0 failures, min gap 100 at k = 5. Replay byte-identical. Note: thin margins at (16,2) and k = 5. No claim held.
+PI_PENDING: #143 → #137 → main; #142, #144.
