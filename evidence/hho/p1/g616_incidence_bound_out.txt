@@ -1,0 +1,6 @@
+P1 0 n b c h missing R 48 40 8 5 1 8 R+missing 9
+P1 4 n b c h missing R 52 44 8 5 1 8 R+missing 9
+P2 0 n b c h missing R 51 43 8 5 1 7 R+missing 8
+P2 4 n b c h missing R 50 42 8 5 1 8 R+missing 9
+P3 0 n b c h missing R 35 28 7 4 2 5 R+missing 7
+P3 6 n b c h missing R 38 31 7 4 2 7 R+missing 9
