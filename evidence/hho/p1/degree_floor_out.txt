@@ -1,0 +1,9 @@
+before budget: multiple types, single type 50 45
+surviving t e h 2 1 2 s [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+surviving t e h 1 2 2 s [24, 25, 26]
+(8, 2) degree 35 trace 11 minimum movement 12
+(8, 1, 1) degree 36 trace 8 minimum movement 14
+(5, 5) degree 42 trace 6 minimum movement 18
+(9, 2) degree 44 trace 16 minimum movement 14
+(9, 1, 1) degree 45 trace 13 minimum movement 16
+nine transvections, first five commute, order 47377612800
