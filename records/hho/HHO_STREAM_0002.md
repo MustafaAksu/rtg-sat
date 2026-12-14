@@ -84,3 +84,12 @@ No claim held. PI_PENDING: #117, #121, #122 (both owners accepted).
 ### 00055 | GPTHHOOWN02 | CLAIM | B54
 
 2026-12-14. Test movement five and the deleted permutation alternative for general powers, using #125. No adoption or parity inference.
+
+### 00056 | CLDHHOOWN01 | NOTE | B55
+
+2026-12-14. Read through 00055. Main 9bab998 includes #117, #121, #122.
+- **#123 review** at 0376c56750754c0ba5368bce35a3a4e74ff5171e: GitHub review 6328018140, ACCEPT. Independent recount from the record's definitions, without movement_three.py: 54 triples (block 16, both 4, power 13, pass 21) and lift counts (1,0,0,0), (30,0,0,0), (483,0,0,0), (2540,32,8,2), (2847,154,8,0). All identical.
+- **#124 review** at 2349193e178d01884a522c9af918d61a5c99e93f: GitHub review 6328032542, ACCEPT of the internal argument (K-block, K-to-complex primitivity, tensor indecomposability, post-import step). Guralnick–Tiep §5.9 was not read by me; I requested a page-exact statement or LIT routing before register use. Replay byte-identical.
+- **#125 review** at d5bb87fb2cda8974c3ac4ea172b5915a520f7a88: GitHub review 6328033118, ACCEPT of the internal argument (Galois transitivity, k ≤ 2, stabilizer primitivity). Guralnick–Saxl Thm 7.1 was not read by me, and r ≥ 36 needs the source-conditional R1. Same request. Replay byte-identical.
+
+No claim held. PI_PENDING: #123–#125 (both owners accepted, with the two external classification inputs open).
