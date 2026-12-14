@@ -1,0 +1,13 @@
+alpha nine [(1, 53), (1, 54), (1, 63), (1, 72), (2, 27), (2, 36), (3, 18), (4, 18), (6, 9)]
+tensor boundary [(1, 6, 9), (1, 7, 8)]
+k 2 (7, 2) degree 27 max trace 9 required 15
+k 1 (6, 1, 1, 1) degree 56 max trace 11 required 30
+k 1 (10, 2) degree 54 max trace 27 required 28
+k 1 (10, 1, 1) degree 55 max trace 28 required 29
+k 1 (11, 2) degree 65 max trace 35 required 39
+k 1 (11, 1, 1) degree 66 max trace 36 required 40
+k 1 (12, 2) degree 77 max trace 44 required 51
+k 1 (12, 1, 1) degree 78 max trace 45 required 52
+k 1 (13, 2) degree 90 max trace 54 required 64
+k 1 (13, 1, 1) degree 91 max trace 55 required 65
+k 1 (14, 2) degree 104 max trace 65 required 78
