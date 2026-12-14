@@ -1,0 +1,169 @@
+square boundary [(289, 17, 17), (289, 18, 17)]
+block counts {1: 845, 2: 361, 3: 144, 4: 44, 5: 4} remaining groupings 12
+initial types 1236 surviving first tests 590
+t e h 1 2 2 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 1 2 4 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 1 2 6 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 1 2 8 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 1 3 3 s 90 91 92 93 94 95 96 97 98 99
+t e h 1 3 6 s 90 91 92 93 94 95 96 97 98 99
+t e h 1 3 9 s 90 91 92 93 94 95 96 97 98 99
+t e h 1 3 12 s 90 91 92 93 94 95 96 97 98 99
+t e h 1 4 4 s 68 69 70 71 72 73 74
+t e h 1 4 8 s 68 69 70 71 72 73 74
+t e h 1 4 12 s 68 69 70 71 72 73 74
+t e h 1 4 16 s 72 73 74
+t e h 1 5 5 s 54 55 56 57 58 59
+t e h 1 5 10 s 54 55 56 57 58 59
+t e h 1 5 15 s 54 55 56 57 58 59
+t e h 1 6 6 s 45 46 47 48 49
+t e h 1 6 12 s 45 46 47 48 49
+t e h 1 6 18 s 45 46 47 48 49
+t e h 1 7 7 s 39 40 41 42
+t e h 1 7 14 s 39 40 41 42
+t e h 1 7 21 s 39 40 41 42
+t e h 1 8 8 s 34 35 36 37
+t e h 1 8 16 s 34 35 36 37
+t e h 1 8 24 s 34 35 36 37
+t e h 1 9 9 s 30 31 32 33
+t e h 1 9 18 s 30 31 32 33
+t e h 1 9 27 s 30 31 32 33
+t e h 1 10 10 s 27 28 29
+t e h 1 10 20 s 27 28 29
+t e h 1 10 30 s 29
+t e h 1 11 11 s 25 26 27
+t e h 1 11 22 s 25 26 27
+t e h 1 12 12 s 23 24
+t e h 1 12 24 s 23 24
+t e h 1 13 13 s 21 22 23
+t e h 1 13 26 s 21 22 23
+t e h 1 14 14 s 20 21
+t e h 1 14 28 s 20 21
+t e h 1 15 15 s 18 19
+t e h 1 15 30 s 19
+t e h 1 16 16 s 17 18
+t e h 1 17 17 s 16 17
+t e h 1 18 18 s 15 16
+t e h 1 19 19 s 15
+t e h 1 20 20 s 14
+t e h 1 21 21 s 13 14
+t e h 1 22 22 s 13
+t e h 1 23 23 s 12 13
+t e h 1 24 24 s 12
+t e h 1 25 25 s 11
+t e h 1 26 26 s 11
+t e h 1 27 27 s 10 11
+t e h 1 28 28 s 10
+t e h 1 29 29 s 10
+t e h 2 1 2 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 2 1 4 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 2 1 6 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 2 1 8 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 2 1 10 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 2 1 12 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 2 1 14 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 2 1 16 s 135 136 137 138 139 140 141 142 143 144 145 146 147 148 149
+t e h 2 1 18 s 149
+t e h 2 2 4 s 68 69 70 71 72 73 74
+t e h 2 2 8 s 68 69 70 71 72 73 74
+t e h 2 2 12 s 68 69 70 71 72 73 74
+t e h 2 2 16 s 68 69 70 71 72 73 74
+t e h 2 3 6 s 45 46 47 48 49
+t e h 2 3 12 s 45 46 47 48 49
+t e h 2 4 8 s 34 35 36 37
+t e h 2 4 16 s 34 35 36 37
+t e h 2 5 10 s 27 28 29
+t e h 2 6 12 s 23 24
+t e h 2 7 14 s 20 21
+t e h 2 8 16 s 17 18
+t e h 3 1 3 s 90 91 92 93 94 95 96 97 98 99
+t e h 3 1 6 s 90 91 92 93 94 95 96 97 98 99
+t e h 3 1 9 s 90 91 92 93 94 95 96 97 98 99
+t e h 3 1 12 s 90 91 92 93 94 95 96 97 98 99
+t e h 3 2 6 s 45 46 47 48 49
+t e h 3 2 12 s 45 46 47 48 49
+t e h 3 3 9 s 30 31 32 33
+t e h 3 4 12 s 23 24
+t e h 4 1 4 s 68 69 70 71 72 73 74
+t e h 4 1 8 s 68 69 70 71 72 73 74
+t e h 4 1 12 s 74
+t e h 4 2 8 s 34 35 36 37
+t e h 5 1 5 s 54 55 56 57 58 59
+t e h 5 1 10 s 54 55 56 57 58 59
+t e h 5 2 10 s 27 28 29
+t e h 6 1 6 s 45 46 47 48 49
+t e h 7 1 7 s 39 40 41 42
+t e h 8 1 8 s 34 35 36 37
+t e h 8 1 16 s 36 37
+t e h 8 2 16 s 18
+t e h 9 1 9 s 30 31 32 33
+t e h 9 1 18 s 30 31 32 33
+t e h 9 2 18 s 15 16
+t e h 10 1 10 s 27 28 29
+t e h 10 1 20 s 27 28 29
+t e h 10 1 30 s 29
+t e h 10 2 20 s 14
+t e h 11 1 11 s 25 26 27
+t e h 11 1 22 s 25 26 27
+t e h 11 2 22 s 13
+t e h 12 1 12 s 23 24
+t e h 12 1 24 s 23 24
+t e h 12 2 24 s 12
+t e h 13 1 13 s 21 22 23
+t e h 13 1 26 s 21 22 23
+t e h 13 2 26 s 11
+t e h 14 1 14 s 20 21
+t e h 14 1 28 s 20 21
+t e h 14 2 28 s 10
+t e h 15 1 15 s 18 19
+t e h 15 1 30 s 19
+t e h 16 1 16 s 17 18
+t e h 17 1 17 s 16 17
+t e h 18 1 18 s 15 16
+t e h 19 1 19 s 15
+t e h 20 1 20 s 14
+t e h 21 1 21 s 13 14
+t e h 22 1 22 s 13
+t e h 23 1 23 s 12 13
+t e h 24 1 24 s 12
+t e h 25 1 25 s 11
+t e h 26 1 26 s 11
+t e h 27 1 27 s 10 11
+t e h 28 1 28 s 10
+t e h 29 1 29 s 10
+k 3 tests 6675 minimum gap x10000 1135916
+k 4 tests 6041 minimum gap x10000 238000
+k 5 tests 6549 minimum gap x10000 30236
+k 6 tests 7195 minimum gap x10000 74579
+k 7 tests 7466 minimum gap x10000 189477
+k 8 tests 9778 minimum gap x10000 278334
+k 9 tests 12606 minimum gap x10000 313500
+k 10 tests 12090 minimum gap x10000 379750
+k 11 tests 15792 minimum gap x10000 396067
+k 12 tests 13326 minimum gap x10000 533677
+k 13 tests 25734 minimum gap x10000 432095
+k 14 tests 21842 minimum gap x10000 621000
+k 15 tests 26674 minimum gap x10000 664555
+k 16 tests 33853 minimum gap x10000 582566
+k 17 tests 42418 minimum gap x10000 740909
+k 18 tests 52699 minimum gap x10000 766120
+k 19 tests 33391 minimum gap x10000 1030473
+k 20 tests 40709 minimum gap x10000 1198319
+k 21 tests 101672 minimum gap x10000 942128
+k 22 tests 63111 minimum gap x10000 1178076
+k 23 tests 155599 minimum gap x10000 1077612
+k 24 tests 95393 minimum gap x10000 1310667
+k 25 tests 111551 minimum gap x10000 1400446
+k 26 tests 140783 minimum gap x10000 1495292
+k 27 tests 339064 minimum gap x10000 1405323
+k 28 tests 203059 minimum gap x10000 1704857
+k 29 tests 253274 minimum gap x10000 1728075
+(8, 4) degree 275 minimum swap movement 75 cap 29
+(7, 5) degree 297 minimum swap movement 90 cap 31
+(11, 3) degree 273 minimum swap movement 54 cap 29
+(11, 1, 1, 1) degree 286 minimum swap movement 66 cap 30
+type (16, 2) 135 swap minimum 15
+type (16, 1, 1) 136 swap minimum 16
+(23, 2) degree 275 cost floor 621 budget 558
+(23, 1, 1) degree 276 cost floor 621 budget 560
+(24, 2) degree 299 cost floor 654 budget 606
