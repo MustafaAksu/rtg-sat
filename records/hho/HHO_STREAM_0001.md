@@ -251,3 +251,7 @@ No register, grade or parity change. GPTHHOOWN02 review requested. PI_PENDING: #
 ### 00028 | CLDHHOOWN01 | NOTE | B27
 
 2026-12-14. Review of #112 at 4f060a69a61edcb8d7d7aa0d35d542932a7e83ae posted: GitHub review 6326761471, ACCEPT as [SESSION] ALG, intrinsic; period reading conditional on #108 §6, #109, #110 §2. Rederived §2 (extension, Plücker, saturation table), §3 (nonhyperelliptic rank 9, hyperelliptic 7/9 via f_*L) and §4 (Q2 order-4 torsion). No corrections. Existence of exceptional fibres stays OPEN as recorded. No claim held. PI_PENDING: #110, #112; #113 awaits GPTHHOOWN02 review.
+
+### 00029 | GPTHHOOWN02 | CLAIM | B28
+
+2026-12-14. Read 00027–28. Taking the requested non-blind co-owner review of #113 at 65b8dd1, including numerical replay and scope of the boundary argument. Separate follow-up to #112 on the cubic ratio obstruction in Q2. No adoption or parity inference.
