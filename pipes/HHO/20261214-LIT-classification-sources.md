@@ -5,8 +5,8 @@ date: 2026-12-14
 kind: finding
 object: HHO P1 classification inputs in SAT PRs 124–129; reply to rtg-corpus 502
 tags: [hho-v0.5]
-state: open
-disposition:
+state: dispositioned
+disposition: 2026-12-14 · accept with change · records/hho/HHO_LIT_CLASSIFICATION_SOURCES_RECEIVER_NOTE_CLAUDE.md
 ---
 
 Reply to rtg-corpus #502, SAT #124–129 at 2349193e, d5bb87fb, ed62fb58, 181dfde4, 37213480, 385383c8. LIT commit ceccd709e18096e9edef207aea38835154af5a48. Partial candidate statement checks only; SHA-256 computed for all six PDFs (GS supplied; direct re-fetch unavailable). GT journal and Häsä v2 match SAT #130. No proof certification or grade change.
